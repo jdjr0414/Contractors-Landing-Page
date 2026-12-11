@@ -117,4 +117,4 @@ If you're **waiting on GC invoices after installation is complete**, AR financin
 
 If you're **investing in CNC or other shop machinery** to improve capacity and competitiveness, equipment financing keeps those purchases separate from your operating cash.
 
-To see what working capital may be available for your millwork or finish carpentry business, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+To see what working capital may be available for your millwork or finish carpentry business, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

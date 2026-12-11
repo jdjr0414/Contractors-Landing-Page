@@ -38,7 +38,7 @@ Invoice financing is tied to specific invoices. [Contractor working capital](/co
 
 ## When does each funding option make sense?
 
-**Invoice financing** fits when you have outstanding invoices from creditworthy clients and need to convert them to cash. **[Contractor working capital](/contractor-working-capital)** fits general operating gaps. A **[contractor line of credit](/contractor-line-of-credit)** fits recurring gaps. **[Construction equipment financing](/construction-equipment-financing)** fits equipment purchases. **[Construction business loans](/construction-business-loans)** fit larger, longer-term needs. Matching the product to the problem improves the fit. If you need to explore options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">explore contractor funding options</a>.
+**Invoice financing** fits when you have outstanding invoices from creditworthy clients and need to convert them to cash. **[Contractor working capital](/contractor-working-capital)** fits general operating gaps. A **[contractor line of credit](/contractor-line-of-credit)** fits recurring gaps. **[Construction equipment financing](/construction-equipment-financing)** fits equipment purchases. **[Construction business loans](/construction-business-loans)** fit larger, longer-term needs. Matching the product to the problem improves the fit. If you need to explore options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">explore contractor funding options</a>.
 
 ## Factoring vs invoice financing: structure matters
 

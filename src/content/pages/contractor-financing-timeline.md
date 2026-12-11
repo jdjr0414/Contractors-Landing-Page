@@ -130,6 +130,6 @@ If you're anticipating a cash gap — a project mobilizing next month, a slow se
 
 **Set up a line of credit early.** The [contractor line of credit](/contractor-line-of-credit) is the most useful tool for recurring cash gaps — but it takes 3–5 business days to establish. Set it up during a good period so it's available when things get tight.
 
-To <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your business, you can get a sense of timelines and amounts before a cash crisis requires fast action.
+To <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your business, you can get a sense of timelines and amounts before a cash crisis requires fast action.
 
 For contractors dealing with a specific cash gap caused by delayed payments, see the [contractor waiting on invoices](/invoice-factoring-contractors) guide for options that work even when you're already in a tight spot.

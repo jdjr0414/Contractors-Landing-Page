@@ -173,4 +173,4 @@ Most subcontracts contain change order provisions that default to "payment for c
 
 *Interest on late change order payment:* Include a provision that change orders not paid within 45 days of approval accrue interest at a defined rate. This doesn't prevent delays, but it creates an economic incentive for timely payment.
 
-For a comprehensive view of financing options available to contractors managing change order cash flow, see [all funding options](/all-funding-options). To explore working capital options specific to your change order exposure, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+For a comprehensive view of financing options available to contractors managing change order cash flow, see [all funding options](/all-funding-options). To explore working capital options specific to your change order exposure, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

@@ -36,7 +36,7 @@ Some rejections are about **experience**, references, or compliance—not financ
 
 ## What to do after repeated rejections
 
-**Ask why.** When possible, get feedback on whether it was price, bonding, capacity, or something else. **Bonding and capacity**: Build [contractor working capital](/contractor-working-capital) and [contractor bonding and financing](/contractor-bonding-and-financing) so you can get bonded and show you can fund the job. **Price**: Ensure your pricing reflects [contractor cash flow](/contractor-cash-flow-problems) reality so you don’t underbid. For a full list of funding options, see [all funding options](/all-funding-options). If you want to explore, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+**Ask why.** When possible, get feedback on whether it was price, bonding, capacity, or something else. **Bonding and capacity**: Build [contractor working capital](/contractor-working-capital) and [contractor bonding and financing](/contractor-bonding-and-financing) so you can get bonded and show you can fund the job. **Price**: Ensure your pricing reflects [contractor cash flow](/contractor-cash-flow-problems) reality so you don’t underbid. For a full list of funding options, see [all funding options](/all-funding-options). If you want to explore, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
 
 ## How to present financial capacity in your bid
 

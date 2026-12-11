@@ -36,7 +36,7 @@ Sometimes you **could** get bonded for the job, but the surety process takes too
 
 ## What to do so you stop losing work over bonding
 
-**Short term**: Get clear feedback from your surety or agent on why you were denied or limited. **Build**: Add [contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) so your balance sheet and liquidity improve. **Reapply** for bonding once you’re stronger. [Government contractor financing](/government-contractor-financing) can support both bonding and working capital for public work. For a full list of funding options, see [all funding options](/all-funding-options). If you want to explore, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+**Short term**: Get clear feedback from your surety or agent on why you were denied or limited. **Build**: Add [contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) so your balance sheet and liquidity improve. **Reapply** for bonding once you’re stronger. [Government contractor financing](/government-contractor-financing) can support both bonding and working capital for public work. For a full list of funding options, see [all funding options](/all-funding-options). If you want to explore, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
 
 ## Turning bonding losses into bonding capacity
 

@@ -150,4 +150,4 @@ Traditional banks move significantly slower:
 
 If you need capital quickly, online lenders are the practical path. If rate optimization is the priority and timeline flexibility exists, traditional banks may offer lower cost.
 
-<a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> for your contracting business. A matching service can present multiple line of credit and working capital options simultaneously, helping you compare terms without multiple individual applications.
+<a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> for your contracting business. A matching service can present multiple line of credit and working capital options simultaneously, helping you compare terms without multiple individual applications.

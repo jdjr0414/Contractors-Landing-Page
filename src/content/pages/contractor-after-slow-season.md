@@ -118,7 +118,7 @@ If you don't have a line established, a working capital advance is your bridge. 
 
 This doesn't mean you can't get financing after a slow season — you often can. But you'll get worse terms. The cost of that difference over a year can easily reach $10,000–$25,000 for a mid-size contractor operation.
 
-To explore what may be available for your current business condition, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> — even after a slow season, there are often workable options.
+To explore what may be available for your current business condition, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> — even after a slow season, there are often workable options.
 
 ## Rebuilding Reserves During Peak Season for Next Winter
 

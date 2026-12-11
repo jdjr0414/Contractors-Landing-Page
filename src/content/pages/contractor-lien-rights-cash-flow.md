@@ -194,4 +194,4 @@ On significant unpaid invoices, many contractors pursue both simultaneously: fil
 
 For most contractors, the [cash flow problems](/contractor-cash-flow-problems) caused by slow payment are the more immediate concern. Financing tools like [accounts receivable financing](/accounts-receivable-financing-contractors) and working capital loans provide immediate relief, while lien rights provide the legal backstop that ultimately motivates payment. For more on available financing options, see [all funding options](/all-funding-options).
 
-To explore financing options that can bridge payment gaps while you pursue collection, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+To explore financing options that can bridge payment gaps while you pursue collection, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

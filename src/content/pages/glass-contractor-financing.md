@@ -117,4 +117,4 @@ If you have **invoices out but can't wait 60–90 days**, AR financing gives you
 
 If you're **building out your equipment fleet**, equipment loans keep your cash available for operations rather than capital expenditures.
 
-To explore what may be available for your glass and glazing business, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+To explore what may be available for your glass and glazing business, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

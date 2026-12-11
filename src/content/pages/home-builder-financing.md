@@ -53,7 +53,7 @@ Lenders underwrite both the builder and the project. They look at:
 - **Credit and financials.** Your business and personal credit, cash reserves, and clean books.
 - **The draw schedule and plans.** Detailed plans, a permit path, and a draw schedule the lender can inspect against.
 
-Spec builders face extra scrutiny on the local market and expected sale price, since the sale repays the loan. Strong documentation and conservative numbers move approvals faster. If you need to compare options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
+Spec builders face extra scrutiny on the local market and expected sale price, since the sale repays the loan. Strong documentation and conservative numbers move approvals faster. If you need to compare options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
 
 ## Construction loan vs. business loan vs. line of credit
 

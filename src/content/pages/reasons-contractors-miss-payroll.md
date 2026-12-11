@@ -44,7 +44,7 @@ You complete work, submit a payment application, and wait. Approval, [constructi
 
 ## What to do so you don’t miss payroll
 
-**Plan for the gap.** Assume payment will be later than you hope. **Line up funding before you need it**: [contractor payroll funding](/contractor-payroll-funding), [contractor working capital](/contractor-working-capital), or a [contractor line of credit](/contractor-line-of-credit). When you have invoices or payment applications outstanding, [accounts receivable financing](/accounts-receivable-financing-contractors) can convert them to cash. For a full list of options, see [all funding options](/all-funding-options). If you want to explore, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+**Plan for the gap.** Assume payment will be later than you hope. **Line up funding before you need it**: [contractor payroll funding](/contractor-payroll-funding), [contractor working capital](/contractor-working-capital), or a [contractor line of credit](/contractor-line-of-credit). When you have invoices or payment applications outstanding, [accounts receivable financing](/accounts-receivable-financing-contractors) can convert them to cash. For a full list of options, see [all funding options](/all-funding-options). If you want to explore, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
 
 ## The cost of missing payroll (beyond the immediate crisis)
 

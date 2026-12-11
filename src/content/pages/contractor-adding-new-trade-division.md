@@ -171,4 +171,4 @@ You submit your invoice at completion. The GC pays in 35 days.
 
 Your cash flow gap: you've deployed $78,000 in costs and will wait 5+ weeks for the $150,000 payment. Working capital of $80,000–$100,000 covers this first project's cost gap and keeps the crew productive on the next project while the first payment processes.
 
-For a full overview of available options to finance new division expansion, see [all funding options](/all-funding-options). To explore what working capital and equipment financing may be available for your expansion, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+For a full overview of available options to finance new division expansion, see [all funding options](/all-funding-options). To explore what working capital and equipment financing may be available for your expansion, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
