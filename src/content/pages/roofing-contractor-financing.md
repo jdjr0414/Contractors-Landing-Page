@@ -174,4 +174,4 @@ Consider your primary need:
 - **Trucks and trailers**: [construction equipment financing](/construction-equipment-financing)
 - **GC invoices outstanding**: [accounts receivable financing](/accounts-receivable-financing-contractors)
 
-For a full comparison, see [all funding options](/all-funding-options). If you need to explore options now, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your roofing contracting business.
+For a full comparison, see [all funding options](/all-funding-options). If you need to explore options now, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your roofing contracting business.

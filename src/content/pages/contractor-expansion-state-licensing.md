@@ -144,4 +144,4 @@ Expanding geographically requires having equipment and vehicles in the new state
 
 Most successful expansions use a combination — relocate underutilized equipment, rent what's needed short-term, and purchase or finance permanent additions as the new market demonstrates sustainability.
 
-For financing support during state expansion, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+For financing support during state expansion, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

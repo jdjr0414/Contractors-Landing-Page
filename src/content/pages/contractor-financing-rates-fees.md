@@ -159,6 +159,6 @@ Not all contractor financing is legitimate or fair. Watch for these warning sign
 
 **Balloon payments.** On some equipment and bridge financing products, a large final payment is due at the end of the term. Understand the full payment schedule before signing — not just the monthly amount.
 
-To explore what financing may be available at current market rates for your business, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>. Comparing multiple offers is the most reliable way to ensure you're getting competitive pricing.
+To explore what financing may be available at current market rates for your business, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>. Comparing multiple offers is the most reliable way to ensure you're getting competitive pricing.
 
 For a broader comparison of all contractor financing tools, see [all funding options](/all-funding-options).

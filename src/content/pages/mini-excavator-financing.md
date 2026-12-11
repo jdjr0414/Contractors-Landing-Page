@@ -107,4 +107,4 @@ Keeping equipment financing separate from operating capital means your working c
 
 For contractors also managing [contractor seasonal cash flow](/contractor-cash-flow-problems) challenges, timing an equipment purchase for late in the busy season — when you have strong cash reserves for the down payment — and starting loan payments heading into the next busy season can help smooth the transition.
 
-To see what mini excavator financing may be available for your business, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+To see what mini excavator financing may be available for your business, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

@@ -127,7 +127,7 @@ Truck financing is not always the only way to put a vehicle to work. Depending o
 - **[Contractor line of credit](/contractor-line-of-credit)**: A revolving line can help with ongoing vehicle expenses — repairs, outfitting, insurance — without taking out a separate loan for each need
 - **[Construction equipment financing](/construction-equipment-financing)**: For vehicles that blur the line between truck and equipment (crane trucks, equipment haulers, service bodies), equipment financing programs may offer better terms than commercial auto loans
 
-If you're ready to explore your options, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your contracting business.
+If you're ready to explore your options, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your contracting business.
 
 ## Getting Started
 

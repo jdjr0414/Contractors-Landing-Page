@@ -44,7 +44,7 @@ Sureties look at the **size and type** of the work you’re bidding. If the proj
 
 ## What to do when you can’t get bonding yet
 
-**Short term**: Get clear feedback from your surety or agent on why you were denied or limited. Focus on the top one or two reasons (often working capital and credit). **Build**: Increase liquidity with [contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit); clean up credit; keep financials current and accurate. **Reapply** once your position is stronger. For a full overview of funding that can support bonding, see [all funding options](/all-funding-options). If you want to explore options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+**Short term**: Get clear feedback from your surety or agent on why you were denied or limited. Focus on the top one or two reasons (often working capital and credit). **Build**: Increase liquidity with [contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit); clean up credit; keep financials current and accurate. **Reapply** once your position is stronger. For a full overview of funding that can support bonding, see [all funding options](/all-funding-options). If you want to explore options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
 
 ## The relationship between bonding and contractor cash flow
 

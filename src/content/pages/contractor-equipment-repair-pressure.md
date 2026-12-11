@@ -34,7 +34,7 @@ Contractors face this pressure when **critical equipment fails** unexpectedly. *
 
 ## When does each funding option make sense?
 
-**Working capital** fits repair bills. **A line of credit** fits when the cost is uncertain or you may need funds for multiple repairs. **Equipment financing** fits replacement. The right choice depends on the situation. If you need to explore options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+**Working capital** fits repair bills. **A line of credit** fits when the cost is uncertain or you may need funds for multiple repairs. **Equipment financing** fits replacement. The right choice depends on the situation. If you need to explore options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
 
 ## The repair-or-replace decision framework
 

@@ -120,4 +120,4 @@ Lenders evaluating excavation contractor financing focus on **revenue consistenc
 - Consider **weather patterns** in your region—if you face predictable seasonal slowdowns, securing a line of credit before the slow period is more effective than seeking emergency capital after cash is depleted
 - Review your **fleet strategy**—owning vs. subcontracting trucks affects when you need capital and for what purpose
 
-Excavation contractors carry the first costs on every project, often weeks before any billing is possible. To explore what fits your situation, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your excavation contracting business.
+Excavation contractors carry the first costs on every project, often weeks before any billing is possible. To explore what fits your situation, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your excavation contracting business.

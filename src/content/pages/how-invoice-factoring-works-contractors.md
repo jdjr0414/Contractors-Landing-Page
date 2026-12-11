@@ -154,4 +154,4 @@ Applying for construction invoice factoring is simpler than applying for a bank 
 4. **Execute a factoring agreement**: Sets the terms — advance rate, fee structure, recourse provisions, minimum volumes.
 5. **Submit your first invoice**: The factor verifies it, notifies your GC, and funds you within 24–48 hours.
 
-<a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> for your contracting business, including invoice factoring and other receivables-based products that can convert your pending payments into working capital today.
+<a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> for your contracting business, including invoice factoring and other receivables-based products that can convert your pending payments into working capital today.

@@ -33,7 +33,7 @@ Contractors face this when **net-60 or net-90 terms** stretch payment. **Governm
 
 ## When does each funding option make sense?
 
-**Accounts receivable or invoice financing** fits when you have clear invoices from creditworthy clients. **Working capital** fits general gaps. **A line of credit** fits recurring gaps. The right choice depends on your receivables and how often the gap happens. If you need to explore options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">explore contractor funding options</a>.
+**Accounts receivable or invoice financing** fits when you have clear invoices from creditworthy clients. **Working capital** fits general gaps. **A line of credit** fits recurring gaps. The right choice depends on your receivables and how often the gap happens. If you need to explore options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">explore contractor funding options</a>.
 
 ## Contract clauses that lock in slow payment
 

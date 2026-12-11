@@ -165,4 +165,4 @@ These are related but distinct tools:
 
 Using the right tool for the right purpose is more efficient than relying on one product for everything. A contractor who finances equipment, factors invoices from slow GCs, and maintains a working capital line for operational float has a more resilient capital structure than one who tries to cover everything with a single loan.
 
-<a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> to strengthen your construction business's working capital position and support your growth in 2026.
+<a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> to strengthen your construction business's working capital position and support your growth in 2026.

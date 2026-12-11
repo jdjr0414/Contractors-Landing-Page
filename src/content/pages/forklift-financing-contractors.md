@@ -130,4 +130,4 @@ Acquiring the right equipment without adequate operating capital is a common mis
 
 For a comprehensive view of financing options available to contractors, see [all funding options](/all-funding-options).
 
-If you are ready to take the next step, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your contracting business.
+If you are ready to take the next step, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your contracting business.

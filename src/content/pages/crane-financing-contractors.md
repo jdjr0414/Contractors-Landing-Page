@@ -122,4 +122,4 @@ Not all equipment lenders have expertise in crane financing. The specialized nat
 
 Crane dealers often have financing programs or preferred lender relationships. Specialized equipment finance companies and banks with dedicated construction lending divisions are also good options. For contractors who want to see multiple options at once, financing platforms that match you with multiple lenders can streamline the comparison process.
 
-To explore crane financing options for your contracting business, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+To explore crane financing options for your contracting business, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

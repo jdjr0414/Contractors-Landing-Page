@@ -34,7 +34,7 @@ Contractors choose used when **budget is a constraint** and used meets the need.
 
 ## When does each funding option make sense?
 
-**Equipment financing** fits used equipment purchases. **SBA loans** may fit when combining with real estate. **Business loans** fit larger capital needs. **A line of credit** might fit smaller purchases. The right choice depends on the amount and your overall plan. If you need to explore options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">explore contractor funding options</a>.
+**Equipment financing** fits used equipment purchases. **SBA loans** may fit when combining with real estate. **Business loans** fit larger capital needs. **A line of credit** might fit smaller purchases. The right choice depends on the amount and your overall plan. If you need to explore options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">explore contractor funding options</a>.
 
 ## What lenders look for when financing used construction equipment
 
