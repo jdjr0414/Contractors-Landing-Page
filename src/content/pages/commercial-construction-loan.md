@@ -53,7 +53,7 @@ Lenders underwrite both the project and the borrower. Expect them to weigh:
 - **Credit and financials.** Business and personal credit, cash reserves, and clean books.
 - **Equity.** Your down payment or contributed equity in the deal.
 
-Owner-occupied projects may open SBA 504 eligibility with a lower down payment. Strong, conservative documentation moves approvals faster. To compare structures for your project, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
+Owner-occupied projects may open SBA 504 eligibility with a lower down payment. Strong, conservative documentation moves approvals faster. To compare structures for your project, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
 
 ## SBA and commercial construction
 

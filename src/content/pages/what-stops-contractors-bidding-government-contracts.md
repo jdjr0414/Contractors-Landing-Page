@@ -40,7 +40,7 @@ Government contracts often use **net-60 or longer** and [retainage](/contractor-
 
 ## What to do so you can bid and perform
 
-**Bonding**: Work with a surety or agent; strengthen [working capital](/contractor-working-capital) and liquidity so you can get bonded. See [contractor bonding and financing](/contractor-bonding-and-financing). **Cash flow**: Secure [contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) so you can fund government jobs. **Compliance**: Pursue certifications that match the work you want. For a full list of options, see [all funding options](/all-funding-options). If you want to explore, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+**Bonding**: Work with a surety or agent; strengthen [working capital](/contractor-working-capital) and liquidity so you can get bonded. See [contractor bonding and financing](/contractor-bonding-and-financing). **Cash flow**: Secure [contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) so you can fund government jobs. **Compliance**: Pursue certifications that match the work you want. For a full list of options, see [all funding options](/all-funding-options). If you want to explore, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
 
 ## The payoff of solving government bidding barriers
 

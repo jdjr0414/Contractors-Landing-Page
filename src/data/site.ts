@@ -74,7 +74,7 @@ export const site = {
   domain: "https://contractorcapitalguide.com",
   phone: "(919) 907-2611",
   phoneHref: "tel:+19199072611",
-  ctaUrl: "https://axiantpartners.com/match",
+  ctaUrl: "https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites",
   ctaText: "Explore contractor funding options",
   ctaSecondary: "See what funding options may be available",
   ctaTertiary: "Review contractor financing options",

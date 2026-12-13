@@ -38,7 +38,7 @@ Contractors face material timing gaps when **starting a new job** and materials 
 
 ## When does each funding option make sense?
 
-**Working capital** fits one-time material needs. **Material purchase financing** fits when the primary issue is supplier payment timing. **A line of credit** fits recurring material gaps. **Business loans** fit larger capital needs. The right choice depends on the amount, frequency, and what you can qualify for. If you need to explore options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
+**Working capital** fits one-time material needs. **Material purchase financing** fits when the primary issue is supplier payment timing. **A line of credit** fits recurring material gaps. **Business loans** fit larger capital needs. The right choice depends on the amount, frequency, and what you can qualify for. If you need to explore options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
 
 ## Related guides
 

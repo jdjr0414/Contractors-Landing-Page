@@ -170,4 +170,4 @@ Winter **survival** is **credit timing** + **cost discipline** + **optional reve
 
 The companies that survive winter well share a pattern: they forecast honestly in September, secure credit in October, make deliberate staff decisions in November, service equipment in December, market in January and February, and arrive in March with credit available, equipment ready, core crew intact, and a spring backlog already building.
 
-If you need to explore **funding**, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+If you need to explore **funding**, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

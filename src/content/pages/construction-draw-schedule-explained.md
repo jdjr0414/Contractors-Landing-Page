@@ -124,6 +124,6 @@ Armed with a clear draw schedule and cash flow projection, you can time your fin
 
 **Retainage planning:** Know from project inception that X% of your contract won't arrive until project completion + 60–90 days. Budget for it, plan for it, and if it creates a post-project cash gap (while you're mobilizing on the next project), factor the retainage receivable.
 
-When you need capital to bridge any of these gaps, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your specific situation. Having the draw schedule information in hand when you apply helps lenders understand the timing of your repayment and often improves the terms you receive.
+When you need capital to bridge any of these gaps, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your specific situation. Having the draw schedule information in hand when you apply helps lenders understand the timing of your repayment and often improves the terms you receive.
 
 For a broader view of how construction payment timing affects your business, see [contractor cash flow problems](/contractor-cash-flow-problems) and the [all funding options](/all-funding-options) overview.

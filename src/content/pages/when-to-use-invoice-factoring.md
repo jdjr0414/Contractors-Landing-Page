@@ -135,6 +135,6 @@ Key questions to ask a construction factoring company:
 
 Most construction-focused factors have minimum invoice sizes of $10,000–$25,000. They also typically want to see that the GC is a recognized company with verifiable financial standing.
 
-To explore what factoring options may be available for your current invoices, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>. Matching with the right factor for your specific trade and GC relationships is the key to making factoring work as an efficient cash flow tool.
+To explore what factoring options may be available for your current invoices, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>. Matching with the right factor for your specific trade and GC relationships is the key to making factoring work as an efficient cash flow tool.
 
 For contractors dealing with a cash crisis while waiting on a GC draw, see [contractor waiting on invoices](/invoice-factoring-contractors) for a broader set of options beyond factoring alone.

@@ -118,7 +118,7 @@ The best protection against pay-when-paid delay isn't legal — it's operational
 
 **Use prompt payment statutes strategically**: Many states' prompt payment laws provide interest penalties for late payment, making delay costly for the GC. Referencing the applicable statute in payment demand letters often accelerates payment.
 
-**Finance the gap now**: Don't let a pay-when-paid delay turn into a payroll crisis. If you have approved invoices from creditworthy GCs and you know payment is coming but delayed, [accounts receivable financing](/accounts-receivable-financing-contractors) converts that delayed payment into immediate cash. <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> before a payment delay becomes a business emergency.
+**Finance the gap now**: Don't let a pay-when-paid delay turn into a payroll crisis. If you have approved invoices from creditworthy GCs and you know payment is coming but delayed, [accounts receivable financing](/accounts-receivable-financing-contractors) converts that delayed payment into immediate cash. <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> before a payment delay becomes a business emergency.
 
 ## Financing Options When Pay-When-Paid Delays Your Payment
 

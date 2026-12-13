@@ -81,4 +81,4 @@ Lenders evaluate contractor applications based on **revenue history**, **time in
 
 ## Next step
 
-If your construction business needs funding for payroll gaps, equipment, materials, or growth, you can [explore contractor funding options](https://axiantpartners.com/match) through our partner platform. The service connects construction businesses with lenders who specialize in contractor financing. Available nationwide. No cost to explore.
+If your construction business needs funding for payroll gaps, equipment, materials, or growth, you can [explore contractor funding options](https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites) through our partner platform. The service connects construction businesses with lenders who specialize in contractor financing. Available nationwide. No cost to explore.

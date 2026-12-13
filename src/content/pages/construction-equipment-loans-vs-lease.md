@@ -37,7 +37,7 @@ Financing keeps your [contractor working capital](/contractor-working-capital) w
 
 ## When does each option make sense?
 
-Loans fit when ownership is the goal. Leases fit when flexibility or a lower monthly number matters more. What's right for you comes down to how you'll use the machine, how long you'll keep it, and what you prefer financially. Ready to look at what's out there? You can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">explore contractor funding options</a>.
+Loans fit when ownership is the goal. Leases fit when flexibility or a lower monthly number matters more. What's right for you comes down to how you'll use the machine, how long you'll keep it, and what you prefer financially. Ready to look at what's out there? You can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">explore contractor funding options</a>.
 
 ## Tax treatment: loans vs leases for construction equipment
 

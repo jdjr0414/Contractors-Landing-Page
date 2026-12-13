@@ -130,4 +130,4 @@ Consider your primary driver:
 
 For a full comparison, see [all funding options](/all-funding-options). For related trade guides, see [electrical contractor financing](/electrical-contractor-financing), [plumbing contractor financing](/plumbing-contractor-financing), and [roofing contractor financing](/roofing-contractor-financing).
 
-If you need to explore options now, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your HVAC contracting business.
+If you need to explore options now, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your HVAC contracting business.

@@ -128,6 +128,6 @@ Column 5: Financing needed (any week where Column 4 goes negative is a financing
 
 Track this weekly once the project starts. When actuals start deviating from the plan — costs running ahead, draws coming in late — you see the problem early and can arrange financing before it becomes a crisis.
 
-To explore what financing options are available for your specific contract and business history, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>. Many first-time commercial contractors qualify for more than they expect when they have a signed contract and clear project documentation.
+To explore what financing options are available for your specific contract and business history, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>. Many first-time commercial contractors qualify for more than they expect when they have a signed contract and clear project documentation.
 
 For more on managing the ongoing cash flow challenges of commercial work, see [contractor cash flow problems](/contractor-cash-flow-problems) and the [all funding options](/all-funding-options) overview.

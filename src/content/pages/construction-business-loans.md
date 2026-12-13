@@ -42,7 +42,7 @@ Contractors have multiple options depending on the situation. **Construction bus
 
 ## When does each funding option make sense?
 
-**Business loans** make sense when you need a defined amount for expansion, acquisition, or a larger project with a set repayment schedule. **SBA loans** may fit when you want longer terms or are combining equipment with real estate. **Equipment financing** fits when the primary need is machinery or vehicles. **Working capital** fits short-term payroll, material, or mobilization gaps. **A line of credit** fits recurring short-term needs. **Accounts receivable financing** fits when invoices are outstanding. **Commercial real estate** fits property purchases. If you need to explore options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
+**Business loans** make sense when you need a defined amount for expansion, acquisition, or a larger project with a set repayment schedule. **SBA loans** may fit when you want longer terms or are combining equipment with real estate. **Equipment financing** fits when the primary need is machinery or vehicles. **Working capital** fits short-term payroll, material, or mobilization gaps. **A line of credit** fits recurring short-term needs. **Accounts receivable financing** fits when invoices are outstanding. **Commercial real estate** fits property purchases. If you need to explore options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
 
 ## How do construction business loans differ from working capital?
 

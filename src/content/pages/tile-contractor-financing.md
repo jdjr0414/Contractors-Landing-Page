@@ -116,4 +116,4 @@ If you're **waiting on invoices that have already been approved but not yet paid
 
 If you're **investing in large equipment** like a bridge saw or floor prep machinery, dedicated equipment financing keeps those costs separate from operating cash.
 
-To explore what may be available for your tile and stone contracting business, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+To explore what may be available for your tile and stone contracting business, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

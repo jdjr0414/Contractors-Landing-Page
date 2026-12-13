@@ -37,7 +37,7 @@ The sharpest payroll pressure often hits during job transitions. Job A is comple
 
 ## When does each funding option make sense?
 
-**Working capital** fits when the need is one-time and short-term. **Payroll funding** fits when the primary issue is labor timing. **A line of credit** fits when you expect recurring gaps and want flexible access. The right choice depends on how often the gap happens and what you can qualify for. If you need to explore options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
+**Working capital** fits when the need is one-time and short-term. **Payroll funding** fits when the primary issue is labor timing. **A line of credit** fits when you expect recurring gaps and want flexible access. The right choice depends on how often the gap happens and what you can qualify for. If you need to explore options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">review contractor financing options</a>.
 
 ## Retainage and final payment: why the last job's money is delayed
 

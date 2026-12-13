@@ -89,4 +89,4 @@ Equipment financing solves **asset** needs. **Operations** still need **[contrac
 
 For the full trade overview, **[landscaping contractor financing](/landscaping-contractor-financing)**. For general construction equipment products, **[construction equipment financing](/construction-equipment-financing)**.
 
-If you need to explore options, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your landscaping equipment needs.
+If you need to explore options, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your landscaping equipment needs.

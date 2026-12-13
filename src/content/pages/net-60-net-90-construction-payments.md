@@ -150,4 +150,4 @@ When you know payment is coming but the wait is too long, financing is the most 
 
 The gap created by net-60 and net-90 payment terms is not a sign of a problem — it's a structural feature of commercial construction. Contractors who plan for it and finance it intelligently can bid more work, operate more consistently, and avoid the crises that come from funding gaps that were predictable but not planned for.
 
-<a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> to bridge your net-60 or net-90 payment gap without disrupting your operations or payroll.
+<a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> to bridge your net-60 or net-90 payment gap without disrupting your operations or payroll.

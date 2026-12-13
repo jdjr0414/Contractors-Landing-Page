@@ -154,6 +154,6 @@ The most reliable way to improve your financing access over time is to systemati
 
 **Establish trade credit.** Supplier accounts (net-30 terms) with material suppliers, reported to Dun & Bradstreet and other business credit bureaus, build a business credit profile separate from personal credit. Several on-time trade payments reported to business bureaus can meaningfully improve business credit scores within 6–12 months.
 
-To explore what financing may currently be available for your minority-owned construction business, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>. Both mainstream contractor financing and program-specific options may be available depending on your certification status, business history, and current cash flow.
+To explore what financing may currently be available for your minority-owned construction business, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>. Both mainstream contractor financing and program-specific options may be available depending on your certification status, business history, and current cash flow.
 
 For a broader view of financing options available to contractors at all stages, see [all funding options](/all-funding-options).

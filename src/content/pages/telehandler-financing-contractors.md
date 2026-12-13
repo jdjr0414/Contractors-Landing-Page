@@ -135,4 +135,4 @@ The application process for telehandler financing is generally straightforward:
 
 Simple applications under $100,000 from creditworthy buyers can often be approved in 24–48 hours. Larger or more complex transactions take 1–2 weeks.
 
-To explore telehandler financing options for your contracting business, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+To explore telehandler financing options for your contracting business, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

@@ -134,4 +134,4 @@ The process is generally simple:
 
 For used equipment, allow extra time for inspection. For new machines from established dealers, the process can often be completed in a few days.
 
-To see what aerial lift financing may be available for your contracting business, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+To see what aerial lift financing may be available for your contracting business, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

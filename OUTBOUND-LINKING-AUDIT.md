@@ -94,7 +94,7 @@ Footer contains only internal links. No Axiant links.
 ## Confirmation
 
 All Axiant links use:
-- `href="https://axiantpartners.com/match"`
+- `href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites"`
 - `target="_blank"`
 - `rel="sponsored noopener noreferrer"`
 

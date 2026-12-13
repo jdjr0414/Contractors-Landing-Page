@@ -127,4 +127,4 @@ Since retainage cannot be directly factored (it's not currently due and payable)
 
 The bottom line: retainage is a feature of construction contracts, not a bug. It's not going away. Contractors who build financing strategies that account for retainage accumulation — rather than being surprised by it — are the ones who maintain operational stability across project cycles.
 
-<a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> to bridge your retainage gap and keep your business fully operational while project closeout plays out on someone else's schedule.
+<a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> to bridge your retainage gap and keep your business fully operational while project closeout plays out on someone else's schedule.

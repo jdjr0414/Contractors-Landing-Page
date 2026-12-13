@@ -171,4 +171,4 @@ Tell your bonding agent before you close the buyout. An experienced agent can br
 
 **8. Close and document.** Execute the purchase agreement, fund the buyout, transfer ownership interests, update corporate documents, and file any required state notifications.
 
-For working capital and financing support during and after a contractor business buyout, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+For working capital and financing support during and after a contractor business buyout, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

@@ -136,6 +136,6 @@ Consider turning down or deferring a project when:
 
 Turning down work is counterintuitive for contractors who've spent years building their reputation and relationships. But a project that damages your cash position, supplier relationships, or ability to fulfill existing contracts creates problems that far outlast the lost revenue.
 
-If you're consistently turning down projects because of capital constraints rather than capacity, that's a signal to build your financing infrastructure. <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> for your business so that financing isn't the reason you're leaving projects on the table.
+If you're consistently turning down projects because of capital constraints rather than capacity, that's a signal to build your financing infrastructure. <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">See what funding options may be available</a> for your business so that financing isn't the reason you're leaving projects on the table.
 
 For a complete view of seasonal cash flow management — including how to handle the slow-season drawdown and spring ramp-up — see [contractor seasonal cash flow](/contractor-cash-flow-problems).

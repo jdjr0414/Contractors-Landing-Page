@@ -133,4 +133,4 @@ A simple reserve target: calculate your average slow-month deficit (fixed costs 
 - **[Landscaping seasonal cash flow](/landscaping-seasonal-cash-flow)** — Calendar and winter bridge.
 - **[Lawn care business financing](/lawn-care-business-financing)** — Routes and maintenance contracts.
 
-If you need to explore funding, you can <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.
+If you need to explore funding, you can <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a>.

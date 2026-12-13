@@ -135,4 +135,4 @@ The application process for compaction equipment varies by machine size and lend
 
 **Over $75,000 (large ride-on rollers, heavy compactors)**: Full underwriting including financial statements, sometimes a site visit or equipment appraisal. Allow 5–10 business days for approval.
 
-If you are ready to explore what financing is available for your compaction equipment needs, <a href="https://axiantpartners.com/match" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your contracting business.
+If you are ready to explore what financing is available for your compaction equipment needs, <a href="https://axiantpartners.com/match?utm_source=contractorcapitalguide.com&utm_medium=referral&utm_campaign=landing_sites" rel="sponsored noopener noreferrer" target="_blank">see what funding options may be available</a> for your contracting business.
