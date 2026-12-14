@@ -6,7 +6,7 @@ dateModified: 2026-07-13
 h1: Home Builder Financing & Construction Loans
 keyTakeaway: Home builders use construction loans for spec and custom homes, builder lines of credit for multiple projects, and equipment or working capital for operations. Construction loans fund in draws tied to build milestones. Available to builders in all 50 states.
 relatedProblems: ["/contractor-cash-flow-problems", "/construction-draw-schedule-explained"]
-relatedSolutions: ["/construction-financing", "/construction-business-loans", "/construction-progress-payment-financing", "/construction-equipment-financing", "/contractor-line-of-credit", "/contractor-working-capital", "/commercial-construction-loan"]
+relatedSolutions: ["/construction-financing", "/construction-business-loans", "/contractor-invoice-financing/", "/construction-equipment-financing", "/contractor-line-of-credit", "/contractor-working-capital", "/commercial-construction-loan"]
 intro: Home builder financing covers the construction loans, builder lines of credit, and working capital that residential builders use to fund spec homes, custom homes, and multiple projects at once.
 quickAnswer: Home builder financing centers on construction loans that fund a build in draws tied to milestones, plus builder lines of credit for running several projects and equipment or working capital for operations. New and spec-home builders match the loan to the project and repay when the home sells or converts to a permanent mortgage. Available to builders in all 50 states.
 ctaTitle: Explore home builder financing options
@@ -61,7 +61,7 @@ Builders use different products for different jobs. A **construction loan** fund
 
 ## Managing cash flow across builds
 
-The hardest part of building is not any single loan—it is the timing between them. You pay subs and buy materials before a draw reimburses you, carry overhead while homes are mid-build, and often start the next foundation before the last home sells. Model your worst month, not your average: the point where two builds are mid-draw, payroll is due, and no sale has closed. A construction loan handles the hard costs of each house, but a [working capital](/contractor-working-capital) reserve or [line of credit](/contractor-line-of-credit) is what absorbs those gaps. See [construction progress payment financing](/construction-progress-payment-financing) for bridging the wait between milestone billing and payment, and [contractor cash flow problems](/contractor-cash-flow-problems) for the broader picture.
+The hardest part of building is not any single loan—it is the timing between them. You pay subs and buy materials before a draw reimburses you, carry overhead while homes are mid-build, and often start the next foundation before the last home sells. Model your worst month, not your average: the point where two builds are mid-draw, payroll is due, and no sale has closed. A construction loan handles the hard costs of each house, but a [working capital](/contractor-working-capital) reserve or [line of credit](/contractor-line-of-credit) is what absorbs those gaps. See [construction progress payment financing](/contractor-invoice-financing/) for bridging the wait between milestone billing and payment, and [contractor cash flow problems](/contractor-cash-flow-problems) for the broader picture.
 
 ## Related funding options for home builders
 

@@ -33,7 +33,7 @@ Construction businesses often face timing gaps between when expenses are due and
 
 **Equipment repairs** can create unexpected pressure. A broken excavator, skid steer, or dump truck can stall a job. The repair bill hits immediately. Downtime affects revenue. Labor may be idle. Projects may slip. The cost of repair plus lost productivity creates real financial pressure. See [contractor equipment repair pressure](/contractor-equipment-repair-pressure) for how contractors sometimes address this.
 
-**Project start costs**—often called mobilization—require upfront spending before the first payment arrives. Materials, labor, equipment transport, and setup costs hit at job start. Client funds arrive after milestones. Contractors who start multiple jobs throughout the year face this pattern repeatedly. See [contractor mobilization costs](/contractor-mobilization-funding-checklist) for more.
+**Project start costs**—often called mobilization—require upfront spending before the first payment arrives. Materials, labor, equipment transport, and setup costs hit at job start. Client funds arrive after milestones. Contractors who start multiple jobs throughout the year face this pattern repeatedly. See [contractor mobilization costs](/contract-mobilization-financing-requirements/) for more.
 
 Other situations include **material timing gaps** (suppliers want payment before or upon delivery; clients pay after milestones), **seasonal slowdowns** (revenue dips while expenses continue), and **expansion opportunities** (growth requires capital before new revenue streams). For a full overview, see [contractor cash flow problems](/contractor-cash-flow-problems).
 

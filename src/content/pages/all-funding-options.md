@@ -72,7 +72,6 @@ faq:
 | [Contract mobilization financing requirements](/contract-mobilization-financing-requirements) | Paperwork for approval |
 | [How the contractor financing process works](/how-contractor-financing-sales-process-works) | Unclear next steps |
 | [How to qualify for government contract financing](/qualify-for-government-contract-financing) | Eligibility blockers |
-| [Government contract mobilization funding](/contractor-mobilization-funding-checklist) | Upfront costs before pay apps |
 | [Financing resources for small contractors](/financing-resources-for-small-contractors) | Small-business funding |
 | [Customer financing options for plumbing contractors](/plumbing-customer-financing-options) | Customers can’t pay upfront |
 | [Customer financing options for HVAC contractors](/hvac-customer-financing-options) | Big-ticket affordability |
@@ -128,21 +127,12 @@ Our guides are organized two ways. **Solution-based** (this page) lists funding 
 
 | Search intent | Guide |
 |---------------|-------|
-| [Contractor financing approval requirements](/contractor-financing-approval-requirements) | What lenders evaluate |
 | [Contractor financing documents checklist](/contractor-financing-documents-checklist) | What to prepare before applying |
-| [Contractor financing prequalification](/contractor-financing-prequalification) | How prequalifying works |
 | [Construction receivables line of credit](/invoice-factoring-contractors) | AR-backed revolving funding |
 | [Contractor line of credit requirements](/contractor-line-of-credit-requirements) | Typical eligibility factors |
 | [Contractor working capital qualification](/contractor-working-capital) | Working-capital approval factors |
 | [Contractor cash flow forecast template](/contractor-cash-flow-problems) | Planning inflows and outflows |
-| [Construction payroll cash flow planning](/construction-payroll-cash-flow-planning) | Payroll timing strategy |
-| [Contractor material financing options](/contractor-material-financing-options) | Material purchase funding |
-| [Construction progress payment financing](/construction-progress-payment-financing) | Funding between draw cycles |
-| [Contractor retainage financing options](/contractor-retainage-financing-options) | Managing held-back funds |
-| [Contractor mobilization funding checklist](/contractor-mobilization-funding-checklist) | Start-of-job capital planning |
 | [Contractor invoice payment acceleration](/invoice-factoring-contractors) | Getting paid faster |
-| [Government contractor invoice financing](/government-contractor-invoice-financing) | Public-sector invoice funding |
-| [Subcontractor invoice financing options](/subcontractor-invoice-financing-options) | Funding when waiting on GC pay |
 
 ## More resources
 

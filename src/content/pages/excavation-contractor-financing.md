@@ -36,7 +36,7 @@ In commercial and civil construction, the excavation contractor mobilizes on day
 
 The problem: first draw eligibility on commercial projects typically requires 10–15% overall project completion. On a $2 million commercial site development project, that means $200,000–$300,000 worth of work must be completed before any billing is received. Depending on site conditions, scope, and weather, reaching that threshold takes 3–6 weeks of continuous work.
 
-During those 3–6 weeks, the excavation contractor is funding the entire operation out of pocket: fuel, operator wages, trucking costs, equipment maintenance, and overhead. A contractor running a three-machine fleet on a medium-size project might spend $40,000–$80,000 before the first invoice is even eligible for submission—let alone paid. For context on how early-project costs affect contractors across trades, see [contractor mobilization costs](/contractor-mobilization-funding-checklist).
+During those 3–6 weeks, the excavation contractor is funding the entire operation out of pocket: fuel, operator wages, trucking costs, equipment maintenance, and overhead. A contractor running a three-machine fleet on a medium-size project might spend $40,000–$80,000 before the first invoice is even eligible for submission—let alone paid. For context on how early-project costs affect contractors across trades, see [contractor mobilization costs](/contract-mobilization-financing-requirements/).
 
 [Contractor working capital](/contractor-working-capital) addresses this specific gap—providing funds to cover the mobilization period until the first draw is received. For more on the general pattern of costs preceding payment, see [how contractors buy materials before getting paid](/how-contractors-buy-materials-before-getting-paid).
 
@@ -82,7 +82,7 @@ Seasonal weather patterns create predictable but unavoidable cash flow pressure.
 
 **Residential subdivision development** involves grading, road construction, utility installation, and lot preparation. Payment terms can be faster than commercial—custom home builders often pay on a schedule tied to site milestones—but subdivision developers often pay on developer-controlled draws that can be slow. A contractor grading 50 lots simultaneously has substantial fuel and labor commitments outstanding at any given time.
 
-**Municipal and government work** includes road grading, stormwater, and site work on public projects. Government projects typically pay net-30 to net-60 from properly submitted invoices, which can be slower than private work. Bonding requirements are common. For government-specific financing challenges, see [government contractor invoice financing](/government-contractor-invoice-financing).
+**Municipal and government work** includes road grading, stormwater, and site work on public projects. Government projects typically pay net-30 to net-60 from properly submitted invoices, which can be slower than private work. Bonding requirements are common. For government-specific financing challenges, see [government contractor invoice financing](/government-contractor-financing/).
 
 **Utility work** (water, sewer, storm drainage) involves excavation for pipe installation and often requires subcontracted pipe crew coordination. Trenching and backfill work creates similar cash flow timing to other excavation work.
 
