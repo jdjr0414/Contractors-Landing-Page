@@ -84,7 +84,7 @@ The pattern is consistent: solar contractors take on a project larger than anyth
 
 **Ground-mount solar** for commercial developers, agricultural users, or community solar projects involves the largest system sizes and the most complex interconnection processes. Equipment costs on a 1–5MW ground-mount project can be $400,000–$2,000,000. Payment terms are negotiated but typically include an equipment delivery milestone and final commissioning payment.
 
-**Government and nonprofit solar** may involve additional procurement requirements, prevailing wage, and payment processing that is slower than private commercial. For government-specific financing, see [government contractor invoice financing](/government-contractor-invoice-financing).
+**Government and nonprofit solar** may involve additional procurement requirements, prevailing wage, and payment processing that is slower than private commercial. For government-specific financing, see [government contractor invoice financing](/government-contractor-financing/).
 
 ## What lenders look at for solar contractor financing
 

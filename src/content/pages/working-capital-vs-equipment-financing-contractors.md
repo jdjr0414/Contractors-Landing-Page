@@ -30,7 +30,7 @@ faq:
 
 ## Working capital: when it fits
 
-[Contractor working capital](/contractor-working-capital) funds **payroll**, **materials**, **mobilization**, and **short-term operating gaps**. Use it when client payments are delayed but expenses continue. For payroll specifically, see [contractor payroll funding](/contractor-payroll-funding). For materials, see [contractor material purchase financing](/contractor-material-purchase-financing). For mobilization, see [contractor mobilization costs](/contractor-mobilization-funding-checklist). For a full overview, see [contractor cash flow problems](/contractor-cash-flow-problems).
+[Contractor working capital](/contractor-working-capital) funds **payroll**, **materials**, **mobilization**, and **short-term operating gaps**. Use it when client payments are delayed but expenses continue. For payroll specifically, see [contractor payroll funding](/contractor-payroll-funding). For materials, see [contractor material purchase financing](/contractor-material-purchase-financing). For mobilization, see [contractor mobilization costs](/contract-mobilization-financing-requirements/). For a full overview, see [contractor cash flow problems](/contractor-cash-flow-problems).
 
 ## Equipment financing: when it fits
 

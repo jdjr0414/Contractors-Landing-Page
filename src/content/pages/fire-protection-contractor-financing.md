@@ -92,7 +92,7 @@ On a large commercial project with a 60-day GC payment term and a slow-paying ow
 
 **Multifamily residential sprinkler systems** — apartment buildings, condominiums, senior housing — have become more common as building codes require residential sprinklers in many jurisdictions. Systems are smaller per unit but the aggregate across a 100-unit building is significant. Payment may be faster than commercial but still follows the GC draw schedule.
 
-**Government and institutional fire protection** — schools, government buildings, military facilities — may involve prevailing wage requirements, certified payroll reporting, and longer payment processing times. For government-specific challenges, see [government contractor invoice financing](/government-contractor-invoice-financing).
+**Government and institutional fire protection** — schools, government buildings, military facilities — may involve prevailing wage requirements, certified payroll reporting, and longer payment processing times. For government-specific challenges, see [government contractor invoice financing](/government-contractor-financing/).
 
 **Fire alarm and detection systems** — a separate but related specialty — have similar cash flow dynamics to sprinkler systems. Material (control panels, initiating devices, notification appliances, conduit, wire) is paid on net-30; commercial payment is net-60/90; inspection and programming delays affect final payment.
 

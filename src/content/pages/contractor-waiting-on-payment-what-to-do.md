@@ -2,7 +2,7 @@
 title: "Contractor Waiting on Payment - What to Do When Clients Pay Slow"
 description: "What contractors can do when waiting on payment. Net-60 and net-90 create cash flow pressure. Accounts receivable financing, working capital, and line of credit options."
 canonicalPath: /contractor-waiting-on-payment-what-to-do
-relatedSolutions: ["/construction-payment-terms-explained", "/construction-progress-payment-financing"]
+relatedSolutions: ["/construction-payment-terms-explained", "/contractor-invoice-financing/"]
 relatedProblems: ["/invoice-factoring-contractors", "/invoice-factoring-contractors", "/how-contractors-start-jobs-before-payment"]
 canonicalPointsTo: /invoice-factoring-contractors
 dateModified: 2026-03-10

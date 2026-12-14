@@ -6,7 +6,7 @@ dateModified: 2026-07-13
 h1: Commercial Construction Loans & Financing
 keyTakeaway: Commercial construction loans fund the build of commercial property in draws tied to milestones, then repay at completion or convert to a permanent mortgage. Contractors and developers use them for ground-up projects, tenant build-outs, and owner-occupied facilities. Available in all 50 states.
 relatedProblems: ["/contractor-cash-flow-problems", "/construction-draw-schedule-explained"]
-relatedSolutions: ["/construction-financing", "/construction-business-loans", "/commercial-real-estate-for-contractors", "/construction-progress-payment-financing", "/construction-equipment-financing", "/contractor-line-of-credit", "/home-builder-financing"]
+relatedSolutions: ["/construction-financing", "/construction-business-loans", "/commercial-real-estate-for-contractors", "/contractor-invoice-financing/", "/construction-equipment-financing", "/contractor-line-of-credit", "/home-builder-financing"]
 intro: Commercial construction loans provide draw-based financing to build or renovate commercial property, disbursed as the project hits milestones and repaid at completion or through a permanent mortgage.
 quickAnswer: A commercial construction loan funds the construction of commercial property—offices, retail, industrial, or owner-occupied facilities—in draws tied to build milestones rather than a lump sum. Interest is charged on the drawn balance during construction, and the loan is repaid at completion or converted to a permanent mortgage (construction-to-permanent). Available to contractors and developers in all 50 states.
 ctaTitle: Explore commercial construction financing
@@ -30,7 +30,7 @@ A commercial construction loan is short-term financing used to build or substant
 
 ## How commercial construction loans work
 
-The mechanics follow the build. At closing you have an approved loan amount, a project budget, and a **draw schedule**. As each phase is completed and inspected—site work, foundation, structure, mechanicals, and finish—you submit a draw request and the lender releases funds, often after an inspection confirms the work. Interest accrues only on the outstanding drawn balance during construction, keeping early carrying costs manageable. Because payment timing and draw timing rarely line up perfectly, understanding the [construction draw schedule](/construction-draw-schedule-explained) and having a plan for [progress payment gaps](/construction-progress-payment-financing) is what keeps a project from stalling mid-build.
+The mechanics follow the build. At closing you have an approved loan amount, a project budget, and a **draw schedule**. As each phase is completed and inspected—site work, foundation, structure, mechanicals, and finish—you submit a draw request and the lender releases funds, often after an inspection confirms the work. Interest accrues only on the outstanding drawn balance during construction, keeping early carrying costs manageable. Because payment timing and draw timing rarely line up perfectly, understanding the [construction draw schedule](/construction-draw-schedule-explained) and having a plan for [progress payment gaps](/contractor-invoice-financing/) is what keeps a project from stalling mid-build.
 
 ## Construction-to-permanent vs. construction-only
 

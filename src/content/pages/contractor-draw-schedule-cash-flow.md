@@ -39,7 +39,7 @@ Payment applications may be delayed by review processes, change orders, back-and
 
 ## Draw timing vs mobilization and startup
 
-Mobilization and startup costs hit before the first draw. Contractors often fund [mobilization costs](/contractor-mobilization-funding-checklist) with [contractor working capital](/contractor-working-capital) or a line of credit. For job-start funding, see [how contractors start jobs before payment](/how-contractors-start-jobs-before-payment). The draw schedule gap is distinct from mobilization—it repeats throughout the project.
+Mobilization and startup costs hit before the first draw. Contractors often fund [mobilization costs](/contract-mobilization-financing-requirements/) with [contractor working capital](/contractor-working-capital) or a line of credit. For job-start funding, see [how contractors start jobs before payment](/how-contractors-start-jobs-before-payment). The draw schedule gap is distinct from mobilization—it repeats throughout the project.
 
 ## Related guides
 
