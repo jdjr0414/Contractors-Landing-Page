@@ -129,7 +129,7 @@ Our guides are organized two ways. **Solution-based** (this page) lists funding 
 |---------------|-------|
 | [Contractor financing documents checklist](/contractor-financing-documents-checklist) | What to prepare before applying |
 | [Construction receivables line of credit](/invoice-factoring-contractors) | AR-backed revolving funding |
-| [Contractor line of credit requirements](/contractor-line-of-credit-requirements) | Typical eligibility factors |
+| [How to qualify for a contractor line of credit](/how-to-qualify-contractor-line-of-credit) | Typical eligibility factors |
 | [Contractor working capital qualification](/contractor-working-capital) | Working-capital approval factors |
 | [Contractor cash flow forecast template](/contractor-cash-flow-problems) | Planning inflows and outflows |
 | [Contractor invoice payment acceleration](/invoice-factoring-contractors) | Getting paid faster |
