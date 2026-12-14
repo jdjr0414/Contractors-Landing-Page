@@ -2,13 +2,13 @@
 title: "Construction Business Loans 2026 - Term Loans for Contractors"
 description: Construction business loans for expansion, acquisition & equipment. SBA, conventional & alternative options. Compare term loans for contractors.
 canonicalPath: /construction-business-loans
-dateModified: 2026-03-10
+dateModified: 2026-12-13
 h1: Construction Business Loans
 keyTakeaway: Business loans fit expansion, acquisition, and larger projects with set repayment schedules. For short-term gaps, use working capital or a line of credit. For equipment only, equipment financing may fit better. Available in all 50 states.
 relatedProblems: ["/contractor-cash-flow-problems", "/construction-business-expansion-funding"]
 relatedSolutions: ["/construction-financing", "/construction-equipment-financing", "/contractor-line-of-credit", "/contractor-working-capital", "/contractor-after-slow-season", "/plumbing-customer-financing-options", "/framing-contractor-financing"]
 intro: Construction business loans provide term financing for contractors who need capital for expansion, acquisition, equipment, or larger projects.
-quickAnswer: Construction business loans are term loans for expansion, acquisition, equipment, or larger projects. They differ from working capital (short-term) and lines of credit (revolving). SBA 7(a) and 504 programs are common. Available to contractors in all 50 states.
+quickAnswer: "Construction business loans are term loans contractors use for expansion, buying another company, equipment, or a yard or shop. SBA 7(a) loans go up to $5 million, with maximum rates of 10.0% to 13.5% depending on loan size (prime was 7.00% in November 2026). SBA 504 loans cover real estate and major equipment with as little as 10% down. At the 13.0% SBA cap, a $100,000 loan over 10 years costs about $1,493 a month. For short-term gaps, a line of credit or working capital usually fits better."
 ctaTitle: Explore contractor funding options
 ctaText: See what may be available for your construction business.
 faq:
@@ -22,11 +22,54 @@ faq:
     answer: Yes. SBA loans are available to qualifying construction businesses for purposes such as equipment, real estate, working capital, and acquisition. SBA 7(a) and 504 programs are commonly used by contractors.
   - question: When should a contractor consider a business loan vs a line of credit?
     answer: A business loan fits when you need a specific amount for a defined purpose with a set repayment schedule. A line of credit fits when you need flexible, recurring access for short-term gaps. The right choice depends on the use and repayment pattern.
+  - question: What is the monthly payment on a $100,000 construction business loan?
+    answer: At 13.0%, the SBA 7(a) maximum rate for loans of $50,001 to $250,000 when prime is 7.00%, a $100,000 loan costs about $1,493 a month over 10 years or $1,819 a month over 7 years. A lower rate brings the payment down. These figures are principal and interest only, before any fees.
+  - question: How much do you need to put down on a construction business loan?
+    answer: It depends on the program. SBA 504 loans for property or major equipment need at least 10% down, 15% for a business two years old or younger or for special-purpose property, and 20% when both apply. Conventional and equipment lenders set their own down payments based on credit and collateral.
 ---
 
 ## What are construction business loans?
 
 Construction business loans are term loans designed for contractors and construction companies. They can fund expansion, equipment purchases, acquisitions, working capital, or other business needs. Terms and structure vary by lender and use. Unlike a [contractor line of credit](/contractor-line-of-credit), which provides revolving access, a business loan typically provides a lump sum with a fixed repayment schedule. This structure can work well when the need is defined and the repayment can be planned. For short-term operating gaps like payroll or materials, [contractor working capital](/contractor-working-capital) may be more appropriate. For equipment, [construction equipment financing](/construction-equipment-financing) is often structured around the asset. Business loans are for larger, longer-term capital needs.
+
+## How much do construction business loans cost? (rates as of November 2026)
+
+SBA loans have rate caps set by the SBA, so they are the easiest to price ahead of time. Bank and alternative lender rates depend on your credit, time in business, and collateral. The table shows the published limits as of November 2026, when the prime rate was 7.00%.
+
+| Loan type and use | Limits | Rate |
+|-------------------|--------|------|
+| SBA 7(a): expansion, acquisition, equipment, working capital | Up to $5,000,000; 10 years for working capital, up to 25 for real estate | 10.0% to 13.5% maximum (prime + 3.0% to + 6.5%) |
+| SBA Express: smaller term loans or lines | Up to $500,000; lines up to 10 years | Same caps as 7(a) |
+| SBA 504: yard, shop, office, major equipment | Debenture up to $5,000,000; 10, 20, or 25 years | Debenture roughly 6% to 7% (November 2026 sale) |
+| Bank line of credit (example: Wells Fargo BusinessLine) | $10,000 to $150,000, revolving | 8.75% to 16.75% (prime + 1.75% to + 9.75%) |
+
+SBA 7(a) maximum rates by loan size, at 7.00% prime:
+
+| Loan size | Maximum rate |
+|-----------|--------------|
+| $50,000 or less | 13.5% (prime + 6.5%) |
+| $50,001 to $250,000 | 13.0% (prime + 6.0%) |
+| $250,001 to $350,000 | 11.5% (prime + 4.5%) |
+| Over $350,000 | 10.0% (prime + 3.0%) |
+
+These are ceilings, not quotes. Lenders can price below them, and variable rates move with prime, so get the current rate from your lender in writing.
+
+## How much would a $100,000 construction business loan cost per month?
+
+At the SBA 7(a) maximum rate, principal and interest work out like this:
+
+| Loan | Rate | Term | Monthly payment | Total interest |
+|------|------|------|-----------------|----------------|
+| $100,000 | 13.0% | 7 years | $1,819 | $52,812 |
+| $100,000 | 13.0% | 10 years | $1,493 | $79,173 |
+| $300,000 | 11.5% | 10 years | $4,218 | $206,144 |
+| $500,000 | 10.0% | 10 years | $6,608 | $292,904 |
+
+A longer term lowers the payment but costs more in total interest. Before you borrow, check that the payment fits your slowest months, not your best ones. If your crews get paid weeks before your customers pay you, read [contractor cash flow problems](/contractor-cash-flow-problems) first. A loan payment on top of a cash flow gap makes the gap worse.
+
+## How much do you need to put down?
+
+For SBA 504 loans, the bank lends at least 50% of the project, the SBA-backed debenture covers up to 40%, and you put in at least 10%. That rises to 15% if your business is two years old or younger or the property is special-purpose, and to 20% when both apply. SBA 7(a) startups (one year or less in operation) need at least 10% of total project costs as an equity injection. Equipment and conventional lenders set their own down payments based on credit and collateral. For property, see [commercial real estate for contractors](/commercial-real-estate-for-contractors).
 
 ## What is the contractor financial problem that business loans address?
 
