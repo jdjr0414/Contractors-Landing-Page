@@ -1,11 +1,11 @@
 ---
-title: "Electrical Contractor Financing & Working Capital"
-description: "Electrical contractor financing: working capital, equipment and tool financing, and lines of credit for electrical contractors. Compare options, rates, and how to qualify. Funds in 1-3 days."
+title: "Electrical Contractor Financing: Loans, Lines of Credit & Trucks"
+description: "Electrical contractor financing compared: working capital, lines of credit, material and receivables financing, SBA loans, and bucket truck and van financing."
 canonicalPath: /electrical-contractor-financing
-dateModified: 2026-05-01
+dateModified: 2026-12-14
 h1: "Electrical Contractor Financing & Working Capital"
 intro: "Electrical contractor financing gives electricians the working capital and equipment financing to cover payroll, wire and panels, trucks, and tools while commercial GCs clear pay apps on net-60 or net-90 terms. Here is how each financing option works and which fits your situation."
-quickAnswer: The top reasons electrical contractors need working capital are weekly payroll vs. delayed GC payment, wire and panels due before draws clear, multiple overlapping commercial projects with staggered timing, vehicle and tool costs that compete with operating cash, commercial subcontractor payment chain delays, and seasonal slow periods in certain markets.
+quickAnswer: "Electrical contractor financing covers the loans and credit lines electricians use to carry payroll, wire and panels, and trucks while GCs pay on net-60 to net-90 terms. The main options are working capital for a one-time gap, a line of credit for recurring gaps across projects, material purchase financing, accounts receivable financing on approved pay apps, equipment financing for bucket trucks and vans, and SBA 7(a) loans of up to $5 million. Lenders mainly look at revenue, bank deposits, time in business and, for receivables financing, the GC's credit."
 keyTakeaway: Electrical contractors need funding for payroll between draws, material purchases (wire, panels, conduit) before payment, vehicle and equipment costs, and commercial project timing gaps. Working capital and lines of credit are the most common tools. Commercial electricians face the widest gaps due to net-60/90 subcontractor payment terms.
 relatedProblems: ["/invoice-factoring-contractors", "/how-contractors-pay-workers-before-invoices-clear", "/contractor-material-timing-gaps"]
 relatedSolutions: ["/contractor-working-capital", "/contractor-line-of-credit", "/construction-equipment-financing", "/crane-financing-contractors", "/electrical-customer-financing-options"]
@@ -26,6 +26,10 @@ faq:
     answer: Revenue history, bank activity, time in business, and the stated use of funds. Licensing and bonding may be considered. For invoice factoring or receivables financing, the creditworthiness of the GC matters as much as your own business profile.
   - question: What is the difference between working capital and a line of credit for electricians?
     answer: Working capital is typically a one-time advance for a specific gap—one payroll period, one material order. A line of credit is revolving—you draw when needed and repay when the draw arrives, then draw again on the next project. For electrical contractors with multiple commercial jobs, a line of credit is usually more efficient than applying for working capital repeatedly.
+  - question: Are SBA loans available to electrical contractors?
+    answer: Yes. SBA 7(a) loans can fund working capital, equipment, refinancing of business debt, real estate, and buying an existing business, with a maximum loan amount of $5 million. SBA does not lend directly; you apply through a participating bank or lender.
+  - question: Can electricians offer customer financing or payment plans?
+    answer: Yes. Many electricians offer homeowners monthly payments for panel upgrades, rewires, and EV charger installs through third-party consumer financing programs, where the lender pays the contractor and the customer repays the lender. That is a different product from financing your own business; see [customer financing options for electrical contractors](/electrical-customer-financing-options).
 ---
 
 ## Top 6 reasons electrical contractors need working capital
@@ -118,7 +122,7 @@ Ten weeks from work completion to payment is not unusual on commercial projects.
 
 ## Common funding options for electrical contractors
 
-Electrical contractors typically choose one of five funding options, depending on whether the gap is a one-time project cost or a recurring swing across multiple jobs:
+Electrical contractors typically choose one of six funding options, depending on whether the gap is a one-time project cost or a recurring swing across multiple jobs:
 
 | Funding option | Best for | Typical funding speed |
 | --- | --- | --- |
@@ -127,6 +131,9 @@ Electrical contractors typically choose one of five funding options, depending o
 | [Material purchase financing](/contractor-material-purchase-financing) | Wire, panels, and conduit that must be paid before the draw clears | 1–3 business days |
 | [Accounts receivable financing](/accounts-receivable-financing-contractors) | Turning approved GC pay applications into immediate cash | 1–3 days once invoices verify |
 | [Equipment financing](/construction-equipment-financing) | Bucket trucks, vans, lifts, and specialty tools | 1–3 business days |
+| SBA 7(a) loan | Larger, longer-term needs such as buying a competitor, refinancing debt, or real estate (up to $5 million) | Applied for through a participating lender |
+
+SBA terms are from the SBA's [7(a) loan program page](https://www.sba.gov/funding-programs/loans/7a-loans) (read December 14, 2026).
 
 ## Documentation that helps electrical contractors qualify
 
