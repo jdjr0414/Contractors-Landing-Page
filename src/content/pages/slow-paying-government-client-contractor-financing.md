@@ -1,10 +1,10 @@
 ---
 title: "Financing for Contractors with Slow‑Paying Government Clients"
-description: Financing options for contractors dealing with slow‑paying government clients. Learn how to manage cash flow when agencies take months to pay for completed work.
+description: Financing options for contractors dealing with slow‑paying government clients. How to manage cash flow when agencies take months to pay for completed work.
 canonicalPath: /slow-paying-government-client-contractor-financing
-dateModified: 2026-03-18
+dateModified: 2026-12-15
 h1: Financing for Contractors with Slow‑Paying Government Clients
-intro: Government clients are usually reliable—but not always fast. When agencies take 60, 90, or even more days to pay, contractors can feel the strain in payroll, materials, and equipment budgets. Financing structures built around government receivables can help.
+intro: Government clients are usually reliable, but not always fast. When agencies take 60, 90, or even more days to pay, contractors can feel the strain in payroll, materials, and equipment budgets. Financing structures built around government receivables can help.
 quickAnswer: Contractors with slow‑paying government clients often use government receivables financing, invoice factoring, working capital facilities, and lines of credit to bridge the gap between pay applications and payments. The best option depends on contract size, payment predictability, and your overall capital needs.
 keyTakeaway: Long payment cycles do not have to limit your ability to pursue profitable government work. By aligning financing with government receivables and planning for delays, you can keep jobs moving while agencies work through their internal processes.
 relatedProblems: ["/contractor-slow-paying-clients", "/why-contractors-run-out-of-cash-mid-project", "/reasons-construction-company-cash-crunches"]

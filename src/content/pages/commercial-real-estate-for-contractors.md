@@ -1,16 +1,17 @@
 ---
 title: "Commercial Real Estate for Contractors - Yards, Shops and Offices"
-description: Commercial real estate financing for contractors. Yards, shops, offices, storage. SBA 504 & conventional options. Compare financing.
+description: "Commercial real estate for contractors: how to finance yards, shops, offices, and storage with SBA 504, a conventional mortgage, or a bridge loan."
 canonicalPath: /commercial-real-estate-for-contractors
 relatedSolutions: ["/commercial-cleaning-business-financing", "/commercial-truck-financing-contractors", "/first-commercial-contract-financing"]
-dateModified: 2026-03-10
+dateModified: 2026-12-15
 h1: Commercial Real Estate for Contractors
 intro: Commercial real estate financing helps contractors purchase or refinance yards, shops, offices, and storage facilities.
+quickAnswer: Commercial real estate financing for contractors is funding to buy or refinance a yard, shop, office, or storage facility your business uses, with the property usually serving as collateral. The main options are a traditional mortgage, an SBA 504 loan, or a bridge loan. SBA 504 is popular because down payments are often around 10% and real estate terms can stretch up to 25 years, but you must occupy at least 51% of the space.
 ctaTitle: Explore contractor funding options
 ctaText: See what may be available for your construction business.
 faq:
   - question: What is commercial real estate financing for contractors?
-    answer: Commercial real estate financing helps contractors purchase or refinance property used for business—yards, shops, offices, storage. It can include traditional mortgages, SBA 504 loans, and bridge loans.
+    answer: Commercial real estate financing helps contractors purchase or refinance property used for business, such as yards, shops, offices, and storage. It can include traditional mortgages, SBA 504 loans, and bridge loans.
   - question: When do contractors need commercial real estate financing?
     answer: Contractors need it when purchasing a new yard, shop, or office; refinancing existing property; or expanding to a larger location. Property is often essential for operations and equipment storage.
   - question: What types of property can be financed?

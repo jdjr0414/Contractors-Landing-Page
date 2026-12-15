@@ -1,10 +1,10 @@
 ---
 title: "SBA Loans for Contractors: 7(a) vs 504, Rates & How to Qualify"
-description: "SBA 7(a) and 504 loans for contractors — low rates, long terms for equipment, real estate, and working capital. See which fits and how to qualify in 2026."
+description: "SBA 7(a) and 504 loans for contractors: low rates, long terms for equipment, real estate, and working capital. See which fits and how to qualify in 2026."
 quickAnswer: "SBA loans give contractors the lowest-cost, longest-term financing available. The 7(a) program funds working capital, equipment, and acquisitions up to $5 million; the 504 program funds real estate and heavy equipment at a low fixed rate. The trade-off is a slower, more documentation-heavy application than alternative lenders."
 canonicalPath: /sba-loans-for-contractors
 relatedSolutions: ["/roofing-customer-financing"]
-dateModified: 2026-03-10
+dateModified: 2026-12-15
 h1: SBA Loans for Contractors
 intro: SBA loans provide contractor financing with favorable terms for equipment, real estate, working capital, and acquisition.
 ctaTitle: Explore contractor funding options
@@ -30,7 +30,7 @@ SBA 7(a) loans can fund equipment, working capital, and acquisition. SBA 504 loa
 
 ## What is the contractor financial situation SBA loans address?
 
-SBA loans address larger capital needs—equipment purchases, real estate, expansion, or acquisition—where longer terms and favorable rates matter. The contractor typically has a solid business but needs significant capital for growth or investment. SBA loans are not for short-term payroll or material gaps; [contractor working capital](/contractor-working-capital) addresses those. They are for defined, longer-term needs where the repayment can be structured over several years. Understanding the use helps contractors choose between SBA loans, [construction business loans](/construction-business-loans), and other options.
+SBA loans address larger capital needs (equipment purchases, real estate, expansion, or acquisition) where longer terms and favorable rates matter. The contractor typically has a solid business but needs significant capital for growth or investment. SBA loans are not for short-term payroll or material gaps; [contractor working capital](/contractor-working-capital) addresses those. They are for defined, longer-term needs where the repayment can be structured over several years. Understanding the use helps contractors choose between SBA loans, [construction business loans](/construction-business-loans), and other options.
 
 ## How do SBA loans differ from conventional construction business loans?
 
@@ -42,11 +42,11 @@ SBA loans offer longer terms, lower down payments in many cases, and government 
 
 ## SBA 7(a) vs 504: which fits construction contractors?
 
-**SBA 7(a)** offers flexibility for working capital, equipment, acquisition, and refinancing. It can fund a mix of uses. **SBA 504** is structured for real estate and major equipment—typically 50% from a bank, 40% from a CDC (Certified Development Company), 10% down. 504 terms are often 10–25 years for real estate, 10 years for equipment. Contractors use 504 for equipment when combining with real estate or when they want the 504 structure. For equipment-only, [construction equipment financing](/construction-equipment-financing) may be simpler. For real estate, see [commercial real estate for contractors](/commercial-real-estate-for-contractors). This 7(a) vs 504 distinction is unique to SBA—not covered in [construction business loans](/construction-business-loans) or equipment guides.
+**SBA 7(a)** offers flexibility for working capital, equipment, acquisition, and refinancing. It can fund a mix of uses. **SBA 504** is structured for real estate and major equipment, typically 50% from a bank, 40% from a CDC (Certified Development Company), 10% down. 504 terms are often 10–25 years for real estate, 10 years for equipment. Contractors use 504 for equipment when combining with real estate or when they want the 504 structure. For equipment-only, [construction equipment financing](/construction-equipment-financing) may be simpler. For real estate, see [commercial real estate for contractors](/commercial-real-estate-for-contractors). This 7(a) vs 504 distinction is unique to SBA and not covered in [construction business loans](/construction-business-loans) or equipment guides.
 
 ## Documentation and timeline: what to expect with SBA loans
 
-SBA loans typically require more documentation than some alternative products: financial statements, tax returns, business plan, project details, and personal financials. **Approval time** can be longer—weeks to months depending on the lender and program. The trade-off is favorable terms: longer repayment, lower down payments, and government backing. If you need faster funding, [construction equipment financing](/construction-equipment-financing) or [contractor working capital](/contractor-working-capital) may move quicker. For preparation, see [how to prepare for contractor financing approval](/blog/prepare-contractor-financing-approval/).
+SBA loans typically require more documentation than some alternative products: financial statements, tax returns, business plan, project details, and personal financials. **Approval time** can be longer: weeks to months, depending on the lender and program. The trade-off is favorable terms: longer repayment, lower down payments, and government backing. If you need faster funding, [construction equipment financing](/construction-equipment-financing) or [contractor working capital](/contractor-working-capital) may move quicker. For preparation, see [how to prepare for contractor financing approval](/blog/prepare-contractor-financing-approval/).
 
 ## Related guides
 

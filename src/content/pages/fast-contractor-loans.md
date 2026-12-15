@@ -1,8 +1,8 @@
 ---
 title: "Fast Contractor Loans - Quick Funding for Construction Businesses"
-description: Fast contractor loans for urgent cash flow needs. Working capital, equipment financing, and alternative lenders. When speed matters for payroll, materials, or equipment.
+description: "Fast contractor loans for urgent payroll, materials, or equipment needs: which options fund fastest, how long approval takes, and what documents speed it up."
 canonicalPath: /fast-contractor-loans
-dateModified: 2026-03-10
+dateModified: 2026-12-15
 h1: Fast Contractor Loans
 relatedProblems: ["/contractor-cash-flow-problems", "/contractor-cash-flow-problems"]
 relatedSolutions: ["/contractor-working-capital", "/contractor-line-of-credit", "/accounts-receivable-financing-contractors", "/demolition-contractor-financing"]
@@ -18,7 +18,7 @@ faq:
   - question: When do contractors need fast financing?
     answer: Payroll due before a draw, material order for an urgent job, equipment breakdown, or mobilization for a new project. Timing gaps create urgency.
   - question: How do fast contractor loans differ from SBA loans?
-    answer: SBA loans typically take longer—weeks to months—due to documentation and approval processes. Alternative lenders and some working capital products may fund in days.
+    answer: SBA loans typically take longer (weeks to months) due to documentation and approval processes. Alternative lenders and some working capital products may fund in days.
 ---
 
 ## When do contractors need fast financing?
@@ -27,7 +27,7 @@ Urgent needs include **payroll due** before a draw arrives, **material orders** 
 
 ## What contractor financing is typically fastest?
 
-[Contractor working capital](/contractor-working-capital) can be faster when documentation is streamlined. [Accounts receivable financing](/accounts-receivable-financing-contractors) may fund quickly when invoices are clear and clients are creditworthy. Some [construction equipment financing](/construction-equipment-financing) moves quickly when the equipment secures the loan. Alternative lenders often have shorter processes than traditional banks. SBA loans typically take longer. For preparation, see [how to prepare for contractor financing approval](/blog/prepare-contractor-financing-approval/).
+[Contractor working capital](/contractor-working-capital) can be faster when your documents are complete and ready. [Accounts receivable financing](/accounts-receivable-financing-contractors) may fund quickly when invoices are clear and clients are creditworthy. Some [construction equipment financing](/construction-equipment-financing) moves quickly when the equipment secures the loan. Alternative lenders often have shorter processes than traditional banks. SBA loans typically take longer. For preparation, see [how to prepare for contractor financing approval](/blog/prepare-contractor-financing-approval/).
 
 ## Documentation and speed
 

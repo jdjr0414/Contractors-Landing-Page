@@ -2,8 +2,9 @@
 title: "Excavator Financing for Contractors - Loans and Leases 2026"
 description: Excavator financing for contractors. New & used. Preserve working capital. Compare equipment loans & leases. Construction equipment financing.
 canonicalPath: /excavator-financing-contractors
-dateModified: 2026-03-10
+dateModified: 2026-12-15
 h1: Excavator Financing for Contractors
+quickAnswer: "Contractors finance excavators mainly with construction equipment financing: term loans secured by the machine, with payments structured to match the revenue it generates. Because the excavator serves as collateral, qualifying can be easier than with unsecured options. New and used machines both qualify. New excavators often get 60–84 month terms, while used ones often get 36–60 months based on age, hours, condition, and resale value. Advance rates often run 80–100% for new equipment. SBA loans may fit when combining equipment with other needs, and a line of credit might fit smaller purchases."
 relatedProblems: ["/contractor-equipment-breakdown-funding", "/how-contractors-afford-heavy-equipment"]
 relatedSolutions: ["/construction-equipment-financing", "/skid-steer-financing-contractors", "/dump-truck-financing-contractors", "/used-construction-equipment-financing", "/deck-customer-financing", "/mini-excavator-financing"]
 intro: Excavators are essential for many contractors. Financing preserves working capital while acquiring the equipment you need.
@@ -15,7 +16,7 @@ faq:
   - question: Can contractors finance used excavators?
     answer: Yes. Both new and used excavators may qualify for equipment financing. Terms may vary based on age, condition, and value. Lenders often focus on equipment that holds value.
   - question: When does excavator financing make sense?
-    answer: It makes sense when you need an excavator to take on jobs, replace failing equipment, or expand—and paying cash would strain reserves. Financing preserves working capital for payroll and operations.
+    answer: It makes sense when you need an excavator to take on jobs, replace failing equipment, or expand, and paying cash would strain reserves. Financing preserves working capital for payroll and operations.
   - question: How does excavator financing differ from working capital?
     answer: Excavator financing is for the machine. Working capital is for payroll, materials, and operating expenses. Use equipment financing for equipment; use working capital for operations.
 ---
@@ -30,7 +31,7 @@ Contractors need it when **taking on new or larger jobs** that require an excava
 
 ## What financing options do contractors use for excavators?
 
-[Construction equipment financing](/construction-equipment-financing) is the primary option—term loans secured by the equipment. [SBA loans](/sba-loans-for-contractors) may fit when combining equipment with other needs. [Construction business loans](/construction-business-loans) may fit larger capital plans. A [contractor line of credit](/contractor-line-of-credit) might fit smaller purchases. For excavators, dedicated equipment financing usually offers the best terms. For used equipment, see [used construction equipment financing](/used-construction-equipment-financing). For loans vs lease, see [construction equipment loans vs lease](/construction-equipment-loans-vs-lease).
+[Construction equipment financing](/construction-equipment-financing) is the primary option: term loans secured by the equipment. [SBA loans](/sba-loans-for-contractors) may fit when combining equipment with other needs. [Construction business loans](/construction-business-loans) may fit larger capital plans. A [contractor line of credit](/contractor-line-of-credit) might fit smaller purchases. For excavators, dedicated equipment financing usually offers the best terms. For used equipment, see [used construction equipment financing](/used-construction-equipment-financing). For loans vs lease, see [construction equipment loans vs lease](/construction-equipment-loans-vs-lease).
 
 ## When does each funding option make sense?
 
@@ -46,11 +47,11 @@ Excavator financing terms vary by lender, equipment type, and borrower. **Term l
 
 ## Excavator-specific considerations: size class, attachments, and use case
 
-Excavators differ from skid steers and dump trucks in how they earn revenue. **Size class** matters—mini excavators (under 6 tons) suit residential and tight sites; standard excavators (10–45 tons) handle commercial and infrastructure; large excavators (45+ tons) fit mining and heavy civil. Lenders assess the asset's resale market for your size class. **Digging depth and reach** affect job capability; a 14-foot dig depth excavator has different value than a 20-foot model. **Attachments**—buckets, hammers, thumbs, grapples—can add 10–30% to the purchase price; some lenders include attachment value in financing, others treat equipment and attachments separately. **Primary use** (site prep, trenching, demolition, utility work) affects depreciation and resale. For versatile loaders that handle grading and material handling, see [skid steer financing](/skid-steer-financing-contractors). For haul vehicles, see [dump truck financing](/dump-truck-financing-contractors).
+Excavators differ from skid steers and dump trucks in how they earn revenue. **Size class** matters: mini excavators (under 6 tons) suit residential and tight sites; standard excavators (10–45 tons) handle commercial and infrastructure; large excavators (45+ tons) fit mining and heavy civil. Lenders assess the asset's resale market for your size class. **Digging depth and reach** affect job capability; a 14-foot dig depth excavator has different value than a 20-foot model. **Attachments** (buckets, hammers, thumbs, grapples) can add 10–30% to the purchase price; some lenders include attachment value in financing, others treat equipment and attachments separately. **Primary use** (site prep, trenching, demolition, utility work) affects depreciation and resale. For versatile loaders that handle grading and material handling, see [skid steer financing](/skid-steer-financing-contractors). For haul vehicles, see [dump truck financing](/dump-truck-financing-contractors).
 
 ## Excavator repair vs replacement: when financing fits
 
-When an excavator breaks down, contractors face a repair-or-replace decision. **Repair** may be funded by [contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) if the cost is manageable. **Replacement** typically fits equipment financing—a new or used excavator secures the loan. If repair costs approach or exceed the value of a replacement, financing a new machine may make more sense. For more on this decision, see [contractor equipment breakdown funding](/contractor-equipment-breakdown-funding) and [construction equipment repair emergency](/blog/construction-equipment-repair-emergency/).
+When an excavator breaks down, contractors face a repair-or-replace decision. **Repair** may be funded by [contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) if the cost is manageable. **Replacement** typically fits equipment financing: a new or used excavator secures the loan. If repair costs approach or exceed the value of a replacement, financing a new machine may make more sense. For more on this decision, see [contractor equipment breakdown funding](/contractor-equipment-breakdown-funding) and [construction equipment repair emergency](/blog/construction-equipment-repair-emergency/).
 
 ## Related guides
 
