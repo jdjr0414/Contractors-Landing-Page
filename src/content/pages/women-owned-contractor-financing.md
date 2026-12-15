@@ -2,11 +2,11 @@
 title: "Contractor Financing for Women-Owned Businesses - Construction Funding"
 description: Contractor financing for women-owned construction businesses. Working capital, equipment financing, and SBA loans. Funding options for women-owned contractors.
 canonicalPath: /women-owned-contractor-financing
-dateModified: 2026-03-10
+dateModified: 2026-12-15
 h1: Contractor Financing for Women-Owned Businesses
-intro: Women-owned construction businesses have access to the same contractor financing options as other contractors—plus potential benefits from SBA and diversity programs. This guide covers funding options and considerations.
-quickAnswer: Women-owned contractor financing includes working capital, equipment financing, lines of credit, and SBA loans. The products are the same as for all contractors. Women-owned business certification may provide access to set-aside contracts and some SBA programs with favorable terms.
-keyTakeaway: Women-owned contractors qualify for the same financing products—working capital, equipment financing, lines of credit, SBA loans. Certification as a women-owned business may help with government and corporate set-asides. Lenders evaluate revenue, bank activity, and use of funds—not ownership structure.
+intro: Women-owned construction businesses have access to the same contractor financing options as other contractors, plus potential benefits from SBA and diversity programs. This guide covers funding options and considerations.
+quickAnswer: Women-owned contractor financing includes working capital, equipment financing, lines of credit, and SBA loans. The products are the same as for all contractors. Women-owned business certification may provide access to set-aside contracts and some SBA programs with favorable terms. Lenders still judge revenue, bank activity, and use of funds, not ownership.
+keyTakeaway: Women-owned contractors qualify for the same financing products—working capital, equipment financing, lines of credit, SBA loans. Certification as a women-owned business may help with government and corporate set-asides. Lenders evaluate revenue, bank activity, and use of funds, not ownership structure.
 relatedProblems: ["/contractor-cash-flow-problems", "/invoice-factoring-contractors", "/contract-mobilization-financing-requirements/"]
 relatedSolutions: ["/contractor-working-capital", "/construction-equipment-financing", "/sba-loans-for-contractors", "/government-contractor-financing", "/minority-owned-contractor-financing", "/veteran-owned-contractor-financing"]
 ctaTitle: Explore contractor funding options

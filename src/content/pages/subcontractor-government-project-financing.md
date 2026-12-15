@@ -2,9 +2,9 @@
 title: "Financing Options for Subcontractors on Government Projects"
 description: Financing options for subcontractors working on government projects. Learn how subs can manage cash flow while waiting on primes and agencies to pay.
 canonicalPath: /subcontractor-government-project-financing
-dateModified: 2026-03-18
+dateModified: 2026-12-15
 h1: Financing Options for Subcontractors on Government Projects
-intro: Subcontractors on government projects face a double delay. They wait for the prime contractor to get paid by the agency—and then for the prime to pay them. Financing options tailored to subs can help bridge this gap without relying solely on personal credit.
+intro: Subcontractors on government projects face a double delay. They wait for the prime contractor to get paid by the agency, and then for the prime to pay them. Financing options built for subs can help bridge this gap without relying solely on personal credit.
 quickAnswer: Subcontractors on government projects can use working capital facilities, invoice factoring, government receivables financing structures, and supplier terms to manage cash flow. The right mix depends on how contracts are written, who pays whom, and how predictable payment timing is on each job.
 keyTakeaway: Even if you are not the prime contractor, you can still access financing that leverages your role on government projects. The key is understanding your contract rights, documenting your work, and choosing partners who understand the payment chain from agency to prime to sub.
 relatedProblems:
@@ -43,7 +43,7 @@ As a subcontractor, you often must:
 
 Without a plan, this can strain your cash flow, especially if a large portion of your backlog is tied to government work through primes.
 
-## Working capital facilities tailored to subs
+## Working capital facilities built for subs
 
 Short‑term [contractor working capital](/contractor-working-capital) facilities can help subs on government projects by:
 
@@ -63,7 +63,7 @@ If your subcontracts involve invoicing the prime directly, [invoice factoring](/
 
 When the prime pays, the factor retains its fee and returns any remaining reserve. This approach converts your claims against the prime into earlier cash, helping you manage the wait between completed work and payment.
 
-## Leveraging government receivables in sub roles
+## Using government receivables in sub roles
 
 Even when you are not billing the agency directly, your work is still part of a government receivable higher up the chain. Some [government receivables financing](/government-receivables-financing) structures can be adapted for subs if:
 

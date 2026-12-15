@@ -3,9 +3,10 @@ title: "Contractor Payroll Between Jobs - Funding Solutions 2026"
 description: "Payroll between jobs: a common contractor cash flow problem. Why it happens, working capital and payroll funding options, and when they may make sense."
 canonicalPath: /contractor-payroll-between-jobs
 relatedSolutions: ["/construction-financing"]
-dateModified: 2026-03-10
+dateModified: 2026-12-15
 h1: Contractor Payroll Between Jobs
 intro: Payroll must be paid when payday arrives, even when project draws have not. This guide explains the problem and the funding options contractors sometimes use.
+quickAnswer: Contractor payroll between jobs is the gap when payday arrives but project draws and client payments have not, often 30, 60, or 90 days after the work is done. Retainage of 5–10% and net-60 or net-90 terms stretch the wait. Contractor working capital fits a one-time gap, contractor payroll funding is built for labor timing, and a contractor line of credit fits gaps that recur.
 ctaTitle: Explore contractor funding options
 ctaText: See what may be available for your construction business.
 faq:
@@ -33,7 +34,7 @@ Contractors face payroll gaps in several situations. **Between draws** when the 
 
 ## The transition trap: when one job ends and the next has not started
 
-The sharpest payroll pressure often hits during job transitions. Job A is complete; final payment may be held by retainage. Job B is signed but mobilization has not begun—or has begun and the first draw is weeks out. Key staff and crew still expect to be paid. There is no active project revenue to draw from. This transition period is distinct from [how contractors pay workers before invoices clear](/how-contractors-pay-workers-before-invoices-clear)—that guide covers the ongoing draw cycle; this one covers the gap when no job is actively paying. [Contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) bridges the transition.
+The sharpest payroll pressure often hits during job transitions. Job A is complete; final payment may be held by retainage. Job B is signed but mobilization has not begun, or has begun and the first draw is weeks out. Key staff and crew still expect to be paid. There is no active project revenue to draw from. This transition period is distinct from [how contractors pay workers before invoices clear](/how-contractors-pay-workers-before-invoices-clear). That guide covers the ongoing draw cycle; this one covers the gap when no job is actively paying. [Contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) bridges the transition.
 
 ## When does each funding option make sense?
 
@@ -41,7 +42,7 @@ The sharpest payroll pressure often hits during job transitions. Job A is comple
 
 ## Retainage and final payment: why the last job's money is delayed
 
-Retainage holds 5–10% until project completion and final acceptance. The last job may be "done" from your perspective, but the retainage check can take weeks or months. Payroll for the crew who finished that job—and the crew starting the next—continues. [Contractor payroll funding](/contractor-payroll-funding) or [contractor working capital](/contractor-working-capital) can bridge the retainage wait. For retainage-specific guidance, see [contractor retainage and cash flow](/blog/contractor-retainage-cash-flow/). This retainage angle is unique to the between-jobs scenario—not covered in general payroll guides.
+Retainage holds 5–10% until project completion and final acceptance. The last job may be "done" from your perspective, but the retainage check can take weeks or months. Payroll for the crew who finished that job, and the crew starting the next, continues. [Contractor payroll funding](/contractor-payroll-funding) or [contractor working capital](/contractor-working-capital) can bridge the retainage wait. For retainage-specific guidance, see [contractor retainage and cash flow](/blog/contractor-retainage-cash-flow/). This retainage angle is unique to the between-jobs scenario and is not covered in general payroll guides.
 
 ## Related guides
 

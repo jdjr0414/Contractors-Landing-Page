@@ -1,11 +1,12 @@
 ---
 title: "Contractor Financing FAQ - Working Capital, Equipment and Loans"
-description: Contractor financing FAQ. Working capital, equipment financing, lines of credit, business loans. Common questions answered. 2026 guide.
+description: "Contractor financing FAQ: plain answers on working capital, equipment financing, lines of credit, business loans, payroll gaps, retainage, and AR financing."
 canonicalPath: /faq
 relatedSolutions: ["/demolition-contractor-financing"]
-dateModified: 2026-03-10
+dateModified: 2026-12-15
 h1: Contractor Financing FAQ
 intro: Common questions about contractor funding options, qualification, and when different products may fit.
+quickAnswer: "Contractor financing usually means one of four products: working capital for payroll, materials, and other operating costs; equipment financing for machinery and vehicles, secured by the equipment; a line of credit for recurring short-term gaps; and business loans with fixed repayment schedules. Accounts receivable financing advances cash against invoices you have already sent. Retainage, often 5–10% withheld until project completion, is a common reason contractors need a bridge. Financing is available to construction businesses in all 50 states."
 ctaTitle: Explore contractor funding options
 ctaText: See what may be available for your construction business.
 faq:
@@ -14,7 +15,7 @@ faq:
   - question: How do contractors finance heavy equipment?
     answer: Contractors typically use equipment financing or equipment loans to purchase excavators, skid steers, dump trucks, and other machinery. Payments are structured to match the revenue the equipment generates.
   - question: When should a contractor consider a line of credit?
-    answer: A line of credit makes sense when a contractor has recurring short-term needs—payroll float, supplier timing gaps, or seasonal slowdowns—and wants flexible access without applying for new financing each time.
+    answer: A line of credit makes sense when a contractor has recurring short-term needs (payroll float, supplier timing gaps, or seasonal slowdowns) and wants flexible access without applying for new financing each time.
   - question: Why do contractors run out of cash between jobs?
     answer: Labor must be paid between jobs. Materials may be purchased before the next project starts. Overhead continues. Revenue from the last job may not have arrived. The gap between jobs creates cash flow pressure.
   - question: Can working capital help cover contractor payroll?
@@ -32,7 +33,7 @@ faq:
   - question: How do I get a construction loan?
     answer: Construction business loans are available through banks, SBA lenders, and alternative lenders. You typically need financial statements, tax returns, and a business plan. SBA 7(a) and 504 programs are common for contractors. See our [construction business loans](/construction-business-loans) guide for more.
   - question: What is the best equipment financing for contractors?
-    answer: The best equipment financing depends on your needs. Construction equipment financing is typically a term loan secured by the equipment—excavators, skid steers, dump trucks. SBA 504 loans work for equipment and real estate. Compare rates, terms, and documentation requirements. See [construction equipment financing](/construction-equipment-financing) for options.
+    answer: The best equipment financing depends on your needs. Construction equipment financing is typically a term loan secured by the equipment, such as excavators, skid steers, and dump trucks. SBA 504 loans work for equipment and real estate. Compare rates, terms, and documentation requirements. See [construction equipment financing](/construction-equipment-financing) for options.
   - question: Can I get a loan for construction equipment?
     answer: Yes. Construction equipment financing lets contractors purchase excavators, skid steers, dump trucks, and other machinery. The equipment secures the loan. Both new and used equipment may qualify. See [construction equipment financing](/construction-equipment-financing) and [equipment-specific guides](/all-funding-options) for options.
 ---
@@ -47,7 +48,7 @@ Contractors typically use equipment financing or equipment loans to purchase exc
 
 ## When should a contractor consider a line of credit?
 
-A line of credit makes sense when a contractor has recurring short-term needs—payroll float, supplier timing gaps, or seasonal slowdowns—and wants flexible access without applying for new financing each time. See [contractor line of credit](/contractor-line-of-credit) for more.
+A line of credit makes sense when a contractor has recurring short-term needs (payroll float, supplier timing gaps, or seasonal slowdowns) and wants flexible access without applying for new financing each time. See [contractor line of credit](/contractor-line-of-credit) for more.
 
 ## Why do contractors run out of cash between jobs?
 
@@ -71,7 +72,7 @@ Equipment financing is for machinery and vehicles. Working capital is for payrol
 
 ## Is contractor financing available in my state?
 
-Yes. Contractor financing—working capital, equipment financing, lines of credit, and business loans—is available to construction businesses in all 50 states. Lenders serve contractors nationwide. We have [state-specific pages](/service-areas) with local construction context for Texas, California, Florida, and other states. See [contractor financing by state](/service-areas#contractor-financing-by-state) for the full list.
+Yes. Contractor financing (working capital, equipment financing, lines of credit, and business loans) is available to construction businesses in all 50 states. Lenders serve contractors nationwide. We have [state-specific pages](/service-areas) with local construction context for Texas, California, Florida, and other states. See [contractor financing by state](/service-areas#contractor-financing-by-state) for the full list.
 
 ## What is retainage and how does it affect cash flow?
 

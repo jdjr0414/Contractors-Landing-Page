@@ -1,11 +1,12 @@
 ---
 title: "Slow Paying Clients - Contractor Cash Flow Solutions"
-description: Slow-paying clients? Net-60, net-90 create pressure. Accounts receivable financing, invoice factoring & working capital for contractors.
+description: "Contractor slow paying clients: why net-60 and net-90 terms squeeze your cash, and how receivables financing, working capital, or a credit line can help."
 canonicalPath: /contractor-slow-paying-clients
 relatedSolutions: ["/contractor-after-slow-season"]
-dateModified: 2026-03-10
+dateModified: 2026-12-15
 h1: Contractor Slow Paying Clients
 intro: When clients take 60 or 90 days to pay, contractors face cash flow pressure. This guide explains the problem and solutions.
+quickAnswer: When clients pay slowly, you finish the work and then wait 60 or 90 days for payment while payroll and materials are due now. Net-60 and net-90 terms, approval processes, and retainage are common causes. Accounts receivable or invoice financing fits when you have clear invoices from creditworthy clients, working capital fits general gaps, and a line of credit fits gaps that recur.
 ctaTitle: Explore contractor funding options
 ctaText: See what may be available for your construction business.
 faq:
@@ -37,11 +38,11 @@ Contractors face this when **net-60 or net-90 terms** stretch payment. **Governm
 
 ## Contract clauses that lock in slow payment
 
-Payment terms are often fixed in the contract before work begins. Net-60, net-90, and retainage may be non-negotiable with large clients. When bidding, factor the cost of carrying receivables into your price—or plan for [accounts receivable financing](/accounts-receivable-financing-contractors) or [contractor working capital](/contractor-working-capital). With smaller clients, you may have leverage to negotiate net-30 or progress payments. This contract-angle is unique to the client relationship—not covered in [construction invoice payment delays](/invoice-factoring-contractors).
+Payment terms are often fixed in the contract before work begins. Net-60, net-90, and retainage may be non-negotiable with large clients. When bidding, factor the cost of carrying receivables into your price, or plan for [accounts receivable financing](/accounts-receivable-financing-contractors) or [contractor working capital](/contractor-working-capital). With smaller clients, you may have leverage to negotiate net-30 or progress payments. This contract-angle is unique to the client relationship and is not covered in [construction invoice payment delays](/invoice-factoring-contractors).
 
 ## When to factor client payment history into future bids
 
-If a client consistently pays at 90 days instead of 60, build that into your next bid. The cost of carrying receivables—or of [contractor working capital](/contractor-working-capital) to bridge the gap—should be reflected in your pricing. Some contractors add a "slow payer" margin for clients with extended payment history. This bid-pricing angle is about the client relationship—distinct from [what contractors do when invoices are delayed](/what-contractors-do-when-invoices-delayed).
+If a client consistently pays at 90 days instead of 60, build that into your next bid. The cost of carrying receivables (or of [contractor working capital](/contractor-working-capital) to bridge the gap) should be reflected in your pricing. Some contractors add a "slow payer" margin for clients with extended payment history. This bid-pricing angle is about the client relationship, distinct from [what contractors do when invoices are delayed](/what-contractors-do-when-invoices-delayed).
 
 ## Related guides
 

@@ -1,12 +1,12 @@
 ---
 title: "How the Contractor Financing Sales Process Works"
-description: Step‑by‑step guide to the contractor financing sales process. What to expect from first inquiry through approval, funding, and renewals when you seek financing for your construction business.
+description: "How the contractor financing sales process works, step by step: discovery, documents, underwriting, the proposal, closing, first funding, and renewals."
 canonicalPath: /how-contractor-financing-sales-process-works
-dateModified: 2026-03-18
+dateModified: 2026-12-15
 h1: How the Contractor Financing Sales Process Works
-intro: Many contractors hesitate to explore financing because they are not sure what will happen after they click “Get started.” Understanding the contractor financing sales process—from first conversation through approval and funding—can make it easier to plan, prepare documents, and choose the right partner.
+intro: Many contractors hesitate to explore financing because they are not sure what will happen after they click “Get started.” Understanding the contractor financing sales process, from first conversation through approval and funding, can make it easier to plan, prepare documents, and choose the right partner.
 quickAnswer: The contractor financing sales process typically starts with an initial discovery call or online form, followed by a review of your contracts, financials, and bank statements. After underwriting, a lender presents options and terms. If you accept, documents are signed, collateral is set up, and funding begins. Strong preparation and clear goals can shorten the timeline and improve your experience.
-keyTakeaway: Contractor financing is not just about rates and fees; it is a relationship‑driven process. Knowing the steps in advance—discovery, documentation, underwriting, proposal, closing, and ongoing monitoring—helps you ask better questions, avoid surprises, and use financing as a tool rather than a last‑minute emergency.
+keyTakeaway: Contractor financing is not just about rates and fees; it is a relationship‑driven process. Knowing the steps in advance (discovery, documentation, underwriting, proposal, closing, and ongoing monitoring) helps you ask better questions, avoid surprises, and use financing as a tool rather than a last‑minute emergency.
 relatedProblems:
   - "/contractor-cash-flow-problems"
   - "/contractor-slow-paying-clients"
@@ -38,7 +38,7 @@ The contractor financing process begins long before any documents are signed. In
 
 On your side, this means being clear about the problem you are trying to solve. Are you struggling to make payroll because a large customer pays in 60 days? Do you want to take on a bigger project but worry about mobilization costs? Or are you replacing ad‑hoc credit card use with something more sustainable? Knowing the specific pain point guides the conversation.
 
-On the provider’s side, discovery covers basics such as your trade, years in business, revenue, major customers, and typical project sizes. They may ask about your state mix, whether you do public or private work, and how you currently handle cash gaps. At this stage you should also ask questions—how their products work, which types of contractors they serve, and what a typical timeline looks like.
+On the provider’s side, discovery covers basics such as your trade, years in business, revenue, major customers, and typical project sizes. They may ask about your state mix, whether you do public or private work, and how you currently handle cash gaps. At this stage you should also ask questions: how their products work, which types of contractors they serve, and what a typical timeline looks like.
 
 The outcome of discovery should be simple: either both sides agree there is potential fit and move on to documentation, or you mutually decide it is not the right product and save time.
 
@@ -58,11 +58,11 @@ If you are pursuing a facility for a specific job, you may also need the signed 
 
 Underwriting is where the provider analyzes your documents and decides how much risk they are comfortable taking. For contractor financing, underwriters look at:
 
-- **Cash flow trends**—are revenues and deposits stable, seasonal, or highly erratic?
-- **Customer mix**—do you have a concentration in one GC or agency, or a healthy spread?
-- **Margins and job performance**—do jobs typically finish on budget, or is there a pattern of cost overruns?
-- **Receivable quality**—who owes you money, and how long does it take them to pay?
-- **Balance sheet strength**—what level of leverage, retained earnings, and working capital do you have?
+- **Cash flow trends**: are revenues and deposits stable, seasonal, or highly erratic?
+- **Customer mix**: do you have a concentration in one GC or agency, or a healthy spread?
+- **Margins and job performance**: do jobs typically finish on budget, or is there a pattern of cost overruns?
+- **Receivable quality**: who owes you money, and how long does it take them to pay?
+- **Balance sheet strength**: what level of leverage, retained earnings, and working capital do you have?
 
 In receivables‑based products, the quality of your customers matters as much as your own credit profile. For example, [government receivables financing](/government-receivables-financing) may receive favorable treatment because agencies are reliable payers, even if they are slow.
 
@@ -75,7 +75,7 @@ Once underwriting has enough information, the provider can present options. A pr
 - Facility type (working capital, factoring, AR line, or [contractor line of credit](/contractor-line-of-credit)).
 - Maximum limits or advance amounts.
 - Advance rates against receivables or contract values.
-- Pricing—fees, discount rates, or interest rates.
+- Pricing: fees, discount rates, or interest rates.
 - Collateral and guarantees required.
 - Reporting and covenant expectations.
 
@@ -90,9 +90,9 @@ If you accept a proposal, the relationship moves into closing. You will receive 
 - Notices of assignment for receivables, when required.
 - UCC filings or other liens on business assets.
 
-Take time to review these documents and ask questions. Some contractors involve their attorney or accountant, especially for larger facilities. Once everything is executed, the provider sets up operational details—bank instructions, online portals, and points of contact.
+Take time to review these documents and ask questions. Some contractors involve their attorney or accountant, especially for larger facilities. Once everything is executed, the provider sets up operational details: bank instructions, online portals, and points of contact.
 
-The first funding event—whether a draw, an invoice sale, or a mobilization advance—often tests the process. A good provider will walk you through this step so you understand exactly what they need and how quickly you can expect funds.
+The first funding event (a draw, an invoice sale, or a mobilization advance) often tests the process. A good provider will walk you through this step so you understand exactly what they need and how quickly you can expect funds.
 
 ## Step 6: Ongoing relationship and renewals
 
@@ -104,7 +104,7 @@ Contractor financing is rarely a one‑time event. Once a facility is in place, 
 
 If your business grows, you may request limit increases or product changes. If you land more government work, for example, you might shift toward structures that lean heavily on government receivables. If you build retained earnings and a strong track record, you might add or transition to a bank [working capital line](/contractor-working-capital) or term debt for equipment.
 
-Treating the relationship as a long‑term partnership—not just a quick fix—can lead to better terms and more flexible support over time.
+Treating the relationship as a long‑term partnership, not just a quick fix, can lead to better terms and more flexible support over time.
 
 ## Using the process to your advantage
 

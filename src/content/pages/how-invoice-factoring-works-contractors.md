@@ -1,12 +1,12 @@
 ---
 title: "How Invoice Factoring Works for Contractors (2026)"
-description: Invoice factoring lets contractors convert approved invoices into immediate cash — without waiting 45–90 days for GC payment. Here's exactly how the process works, what it costs, and when it makes sense.
+description: "How invoice factoring works for contractors: sell an approved invoice, get 80–90% in 24–48 hours, and pay a 1.5–5% fee. Costs, steps, and when it fits."
 canonicalPath: /how-invoice-factoring-works-contractors
-dateModified: 2026-05-01
+dateModified: 2026-12-15
 h1: How Invoice Factoring Works for Contractors (2026)
-intro: Invoice factoring is one of the oldest financing tools in existence, and it's one of the most practical for contractors. The concept is simple — you've done the work, you're waiting to get paid, and a factoring company advances you most of that money now. But the details of how construction invoice factoring works, what it costs, and when it's better or worse than other options matter a great deal.
+intro: Invoice factoring is one of the oldest financing tools in existence, and it's one of the most practical for contractors. The concept is simple. You've done the work, you're waiting to get paid, and a factoring company advances you most of that money now. But the details of how construction invoice factoring works, what it costs, and when it's better or worse than other options matter a great deal.
 quickAnswer: Invoice factoring for contractors works by selling an approved invoice (or pay application) to a factoring company at a small discount. The factor advances 80–90% of the invoice value upfront, then collects from your GC or project owner. When the GC pays, the factor remits the remaining balance minus their fee (typically 1.5–5% per 30-day period). You get cash in 24–48 hours instead of 45–90 days.
-keyTakeaway: Invoice factoring converts pending GC payments into immediate working capital. It's not a loan — you're selling a receivable. Rates run 1.5–5% per 30-day period, advance rates are 80–90%, and the GC's creditworthiness matters more than yours. It's most effective for contractors with slow-paying but reliable GCs and a steady volume of approved invoices.
+keyTakeaway: Invoice factoring converts pending GC payments into immediate working capital. It's not a loan. You're selling a receivable. Rates run 1.5–5% per 30-day period, advance rates are 80–90%, and the GC's creditworthiness matters more than yours. It's most effective for contractors with slow-paying but reliable GCs and a steady volume of approved invoices.
 relatedProblems: ["/contractor-cash-flow-problems", "/invoice-factoring-contractors", "/contractor-cash-flow-problems"]
 relatedSolutions: ["/contractor-working-capital", "/contractor-line-of-credit", "/construction-equipment-financing", "/generator-customer-financing", "/when-to-use-invoice-factoring", "/how-contractor-financing-sales-process-works"]
 ctaTitle: Explore contractor funding options
@@ -15,22 +15,22 @@ faq:
   - question: How fast can I get money through invoice factoring?
     answer: Most factoring companies fund within 24–48 hours of approving an invoice. The first submission may take slightly longer (3–5 days) while the factor verifies the GC and your account, but subsequent submissions in an established factoring relationship are often same-day or next-day.
   - question: Does invoice factoring affect my relationship with my GC?
-    answer: Yes, but usually not negatively. The factor will notify your GC that payment should be remitted to the factor (this is called a notice of assignment). Most institutional GCs are familiar with factoring and handle it routinely. Some contractors are concerned about this, but in practice GCs rarely view factoring negatively — they understand subcontractor cash flow realities.
+    answer: Yes, but usually not negatively. The factor will notify your GC that payment should be remitted to the factor (this is called a notice of assignment). Most institutional GCs are familiar with factoring and handle it routinely. Some contractors are concerned about this, but in practice GCs rarely view factoring negatively, since they understand subcontractor cash flow realities.
   - question: What's the difference between recourse and non-recourse factoring?
     answer: In recourse factoring, if the GC doesn't pay the invoice, you (the contractor) are responsible for repaying the advance. In non-recourse factoring, the factor absorbs the loss if the GC doesn't pay due to credit-related reasons (like bankruptcy). Non-recourse factoring costs more. Most construction factoring is recourse because GC bankruptcy is relatively rare.
   - question: Can I factor retainage?
-    answer: Generally no. Retainage is not a due-and-payable receivable — it's a contingent amount held until project completion conditions are met. Factoring companies typically will not advance against retainage because the GC has no obligation to pay it until those conditions are satisfied.
+    answer: Generally no. Retainage is not a due-and-payable receivable. It's a contingent amount held until project completion conditions are met. Factoring companies typically will not advance against retainage because the GC has no obligation to pay it until those conditions are satisfied.
   - question: What types of contractors use invoice factoring most?
-    answer: Electrical, mechanical, plumbing, drywall, framing, roofing, and concrete subcontractors use factoring frequently — any sub with large institutional GC customers, consistent pay application cycles, and a gap between labor/material costs and draw payment. Specialty trades with high-value invoices and creditworthy GCs are ideal factoring candidates.
+    answer: Electrical, mechanical, plumbing, drywall, framing, roofing, and concrete subcontractors use factoring frequently, especially any sub with large institutional GC customers, consistent pay application cycles, and a gap between labor/material costs and draw payment. Specialty trades with high-value invoices and creditworthy GCs are ideal factoring candidates.
 ---
 
 ## What Is Invoice Factoring for Contractors?
 
-Invoice factoring — also called accounts receivable factoring — is a financing arrangement where a contractor sells an unpaid invoice to a third-party company (the "factor") in exchange for immediate cash. The factor pays the contractor most of the invoice value upfront, then collects the full invoice amount directly from the GC or project owner when payment is due.
+Invoice factoring (also called accounts receivable factoring) is a financing arrangement where a contractor sells an unpaid invoice to a third-party company (the "factor") in exchange for immediate cash. The factor pays the contractor most of the invoice value upfront, then collects the full invoice amount directly from the GC or project owner when payment is due.
 
-It is not a loan. You're not borrowing money and promising to repay it. You're selling a financial asset — a receivable — that you already earned by performing work. This distinction matters for two reasons: first, it doesn't add debt to your balance sheet in the traditional sense; second, approval is based primarily on the creditworthiness of the party paying the invoice (your GC), not just your own credit profile.
+It is not a loan. You're not borrowing money and promising to repay it. You're selling a financial asset (a receivable) that you already earned by performing work. This distinction matters for two reasons: first, it doesn't add debt to your balance sheet in the traditional sense; second, approval is based primarily on the creditworthiness of the party paying the invoice (your GC), not just your own credit profile.
 
-For contractors, this solves a fundamental problem: you've submitted an approved pay application for $200,000 in work you completed last month. Your GC is reliable and will pay — but not for 45–60 days. Your payroll runs every Friday. Your material suppliers want payment in 30 days. Invoice factoring converts that $200,000 receivable into $160,000–$180,000 in your account within 24–48 hours.
+For contractors, this solves a fundamental problem: you've submitted an approved pay application for $200,000 in work you completed last month. Your GC is reliable and will pay, but not for 45–60 days. Your payroll runs every Friday. Your material suppliers want payment in 30 days. Invoice factoring converts that $200,000 receivable into $160,000–$180,000 in your account within 24–48 hours.
 
 Read more about [accounts receivable financing for contractors](/accounts-receivable-financing-contractors) to see how factoring compares to other receivables-based products.
 
@@ -52,7 +52,7 @@ Once approved, the factor wires 80–90% of the invoice face value directly to y
 
 **Step 4: Your GC pays the factor**
 
-When payment is due (net-30, net-45, net-60, etc.), your GC remits payment directly to the factor — not to you. The factor notifies your GC of this arrangement (notice of assignment) at the outset. The GC sends the full $200,000 to the factor.
+When payment is due (net-30, net-45, net-60, etc.), your GC remits payment directly to the factor, not to you. The factor notifies your GC of this arrangement (notice of assignment) at the outset. The GC sends the full $200,000 to the factor.
 
 **Step 5: The factor remits the remaining balance minus the factoring fee**
 
@@ -80,9 +80,9 @@ Both factoring and working capital loans solve the contractor cash flow problem,
 - Fixed cost (factor rate or interest rate applied to loan amount)
 - Better for: mobilization costs before billing begins, general operating capital, situations where there's no specific large invoice to factor
 
-**Which is faster?** Both can be fast — factoring typically funds in 24–48 hours; working capital loans from online lenders also often fund in 24–72 hours. Neither is dramatically faster than the other in most cases.
+**Which is faster?** Both can be fast: factoring typically funds in 24–48 hours; working capital loans from online lenders also often fund in 24–72 hours. Neither is dramatically faster than the other in most cases.
 
-**Which is better?** That depends on your specific situation. A contractor with $100,000 in approved pay applications from a creditworthy GC might prefer factoring — it's directly tied to money you've earned. A contractor who needs $50,000 for materials before billing begins would need a working capital loan, since there's no invoice yet to factor.
+**Which is better?** That depends on your specific situation. A contractor with $100,000 in approved pay applications from a creditworthy GC might prefer factoring, since it's directly tied to money you've earned. A contractor who needs $50,000 for materials before billing begins would need a working capital loan, since there's no invoice yet to factor.
 
 Many contractors use both: a working capital line for operational float and factoring for specific large invoices when the wait is particularly long.
 
@@ -102,7 +102,7 @@ Some factors charge a flat fee per period; others structure fees weekly (0.5–1
 
 **Other fees**: Some factors charge application fees, setup fees, or minimum monthly volume requirements. Read the full agreement. Ask specifically about: minimum factoring volume, fees if the GC pays late (beyond 90 days), and whether you can factor selectively (not all invoices) or must factor a minimum percentage of your total receivables.
 
-**Is factoring expensive?** Compared to a traditional bank loan (5–8% annually), yes. But traditional banks don't provide 24-hour funding based on receivable value. The relevant comparison is: what does it cost you to not have the money? If you're turning down projects, paying crew overtime on a rush job, or using personal credit cards at 22%, factoring at 3% for 45 days (roughly 24% annualized) might be cheaper than your alternatives — and it scales with your work volume.
+**Is factoring expensive?** Compared to a traditional bank loan (5–8% annually), yes. But traditional banks don't provide 24-hour funding based on receivable value. The relevant comparison is: what does it cost you to not have the money? If you're turning down projects, paying crew overtime on a rush job, or using personal credit cards at 22%, factoring at 3% for 45 days (roughly 24% annualized) might be cheaper than your alternatives, and it scales with your work volume.
 
 ## What Makes a Contractor Invoice Factorable
 

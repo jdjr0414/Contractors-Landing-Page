@@ -1,10 +1,10 @@
 ---
 title: "How Contractors Pay Workers Before Invoices Clear"
-description: "Contractors pay workers weekly but clients pay in 30-90 days. How to cover payroll when invoices are delayed. Working capital and payroll funding options explained."
+description: "How contractors pay workers before invoices clear: crews get paid weekly while clients pay in 30-90 days. Working capital and payroll funding options explained."
 canonicalPath: /how-contractors-pay-workers-before-invoices-clear
 relatedSolutions: ["/pay-when-paid-construction", "/why-contractor-invoices-arent-paid-faster"]
 relatedProblems: ["/invoice-factoring-contractors", "/how-contractors-buy-materials-before-getting-paid", "/how-contractors-start-jobs-before-payment"]
-dateModified: 2026-03-10
+dateModified: 2026-12-15
 h1: How Contractors Pay Workers Before Invoices Clear
 intro: Payday arrives every week. Client payments often arrive 30, 60, or 90 days later. This guide explains how contractors handle the gap and what options exist.
 quickAnswer: "Contractors pay workers before invoices clear by using contractor working capital, payroll funding, or a line of credit to bridge the gap. Labor must be paid weekly or biweekly, but project draws and client payments often arrive weeks or months later. Funding bridges the timing mismatch so payroll can be met while waiting for payment."
@@ -18,7 +18,7 @@ faq:
   - question: How is payroll funding different from working capital?
     answer: Payroll funding is often designed specifically for payroll timing gaps. Working capital is broader and can cover payroll, materials, or other operating needs. Both address the same timing problem.
   - question: When does a line of credit make sense for payroll gaps?
-    answer: A line of credit makes sense when payroll gaps happen regularly—between draws, between jobs, or during seasonal slowdowns. You draw when needed and repay when cash arrives. It offers flexible access without reapplying each time.
+    answer: "A line of credit makes sense when payroll gaps happen regularly: between draws, between jobs, or during seasonal slowdowns. You draw when needed and repay when cash arrives. It offers flexible access without reapplying each time."
   - question: What do contractors do when they cannot pay workers on time?
     answer: Contractors typically use working capital, payroll funding, or a line of credit to bridge the gap. Skipping pay periods risks losing crew and damaging relationships. Funding preserves payroll while waiting for client payment.
   - question: How long do contractors typically wait for payment?
@@ -27,11 +27,11 @@ faq:
 
 ## The contractor payroll problem
 
-Contractors face a simple but persistent challenge: workers expect to be paid every week or two, but clients often pay 30, 60, or 90 days after work is completed. You finish a phase, submit for payment, and wait. Meanwhile payday arrives. The crew has bills to pay. Skipping a pay period is not an option—losing good workers over a timing gap is costly. This is one of the most common [contractor cash flow problems](/contractor-cash-flow-problems) and a main reason contractors look for funding. For a full overview of contractor cash flow, see the [contractor cash flow guide](/contractor-cash-flow-problems).
+Contractors face a simple but persistent challenge: workers expect to be paid every week or two, but clients often pay 30, 60, or 90 days after work is completed. You finish a phase, submit for payment, and wait. Meanwhile payday arrives. The crew has bills to pay. Skipping a pay period is not an option. Losing good workers over a timing gap is costly. This is one of the most common [contractor cash flow problems](/contractor-cash-flow-problems) and a main reason contractors look for funding. For a full overview of contractor cash flow, see the [contractor cash flow guide](/contractor-cash-flow-problems).
 
 ## Why this happens in construction
 
-Construction payment cycles rarely align with expense cycles. Commercial and government projects commonly use net-30, net-60, or net-90 payment terms. You complete work, submit an invoice, and the client has 30, 60, or 90 days to pay. Retainage—a portion held until project completion—can extend the wait further. Draw schedules may not match payroll cycles. Even when jobs are profitable, the timing creates real pressure. Labor is a fixed cost that cannot be deferred. Materials and equipment have their own payment schedules. Understanding why the gap exists helps contractors plan and choose the right solution.
+Construction payment cycles rarely align with expense cycles. Commercial and government projects commonly use net-30, net-60, or net-90 payment terms. You complete work, submit an invoice, and the client has 30, 60, or 90 days to pay. Retainage (a portion held until project completion) can extend the wait further. Draw schedules may not match payroll cycles. Even when jobs are profitable, the timing creates real pressure. Labor is a fixed cost that cannot be deferred. Materials and equipment have their own payment schedules. Understanding why the gap exists helps contractors plan and choose the right solution.
 
 ## How contractors typically handle it
 
@@ -39,11 +39,11 @@ Contractors use several approaches. Some build reserves during busy periods to c
 
 ## What is contractor working capital?
 
-Contractor working capital is funding used to cover day-to-day operating costs—payroll, materials, fuel, jobsite expenses—when client payments are delayed. Unlike [construction equipment financing](/construction-equipment-financing), which is tied to a specific asset, working capital supports general operations. It is designed for short-term cash flow gaps. When you need to pay workers and the money has not arrived yet, working capital bridges the gap. It is one of the most common tools contractors use for payroll timing.
+Contractor working capital is funding used to cover day-to-day operating costs (payroll, materials, fuel, jobsite expenses) when client payments are delayed. Unlike [construction equipment financing](/construction-equipment-financing), which is tied to a specific asset, working capital supports general operations. It is designed for short-term cash flow gaps. When you need to pay workers and the money has not arrived yet, working capital bridges the gap. It is one of the most common tools contractors use for payroll timing.
 
 ## What is contractor payroll funding?
 
-Contractor payroll funding is a product designed specifically for payroll gaps. It addresses the same timing problem as working capital but may be structured around payroll needs. When the primary issue is labor timing—payday before the next draw—payroll funding can provide targeted relief. Some contractors use it when they have a clear payroll shortfall and need funds quickly. For more on when it fits, see [contractor payroll funding](/contractor-payroll-funding).
+Contractor payroll funding is a product designed specifically for payroll gaps. It addresses the same timing problem as working capital but may be structured around payroll needs. When the primary issue is labor timing (payday before the next draw), payroll funding can provide targeted relief. Some contractors use it when they have a clear payroll shortfall and need funds quickly. For more on when it fits, see [contractor payroll funding](/contractor-payroll-funding).
 
 ## When does a line of credit fit?
 
@@ -51,7 +51,7 @@ A [contractor line of credit](/contractor-line-of-credit) fits when payroll gaps
 
 ## Funding options contractors sometimes use
 
-Contractors have several options for covering payroll before invoices clear. **[Contractor working capital](/contractor-working-capital)** provides a one-time advance for short-term gaps. **[Contractor payroll funding](/contractor-payroll-funding)** addresses payroll timing specifically. A **[contractor line of credit](/contractor-line-of-credit)** offers revolving access for recurring gaps. **[Accounts receivable financing](/accounts-receivable-financing-contractors)** converts outstanding invoices into immediate cash when you have clear invoices from creditworthy clients. Matching the product to your pattern—one-time vs. recurring, payroll-specific vs. general—improves the fit.
+Contractors have several options for covering payroll before invoices clear. **[Contractor working capital](/contractor-working-capital)** provides a one-time advance for short-term gaps. **[Contractor payroll funding](/contractor-payroll-funding)** addresses payroll timing specifically. A **[contractor line of credit](/contractor-line-of-credit)** offers revolving access for recurring gaps. **[Accounts receivable financing](/accounts-receivable-financing-contractors)** converts outstanding invoices into immediate cash when you have clear invoices from creditworthy clients. Matching the product to your pattern (one-time vs. recurring, payroll-specific vs. general) improves the fit.
 
 ## When is it a timing problem vs. a profitability problem?
 

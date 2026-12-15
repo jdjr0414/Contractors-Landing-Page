@@ -1,10 +1,11 @@
 ---
-title: "Contractor Retainage and Cash Flow"
-description: Retainage holds 5–10% until project completion. How it affects cash flow and which funding products bridge the gap.
+title: "Contractor Retainage and Cash Flow: Funding the Gap"
+description: Contractor retainage holds back 5–10% of payment until project completion. How it affects cash flow and which funding products bridge the gap until release.
 pubDate: 2026-03-07
+dateModified: 2026-12-15
 canonicalPath: /blog/contractor-retainage-cash-flow/
 excerpt: Retainage can stretch payment timelines. This guide explains the cash flow impact and funding options when retainage is held.
-quickAnswer: Retainage is a portion of payment—often 5–10%—held until project completion. Contractors complete work but do not receive full payment until the project is done. Working capital, lines of credit, and accounts receivable financing can bridge the gap. Invoice financing typically applies to amounts that are due; retainage may not be eligible until released.
+quickAnswer: Retainage is a portion of payment (often 5–10%) held until project completion. Contractors complete work but do not receive full payment until the project is done. Working capital, lines of credit, and accounts receivable financing can bridge the gap. Invoice financing typically applies to amounts that are due; retainage may not be eligible until released.
 relatedFunding:
   - /contractor-working-capital
   - /contractor-line-of-credit
@@ -46,11 +47,11 @@ Understanding the retention percentage and release timing in your contract helps
 
 ## Why is retainage common in construction contracts?
 
-Retainage protects the owner from defects, incomplete work, or contractor default. It gives the owner leverage until the project is fully complete. The structure is standard in many commercial and government contracts. Contractors who understand it can plan accordingly—including how to fund the gap until release.
+Retainage protects the owner from defects, incomplete work, or contractor default. It gives the owner leverage until the project is fully complete. The structure is standard in many commercial and government contracts. Contractors who understand it can plan accordingly, including how to fund the gap until release.
 
 ## Retainage timing: when does release typically occur?
 
-Release often happens at final inspection and acceptance, sometimes 30–60 days after substantial completion. Some contracts specify a percentage held until project closeout. The timeline varies by contract and project type—government work may have different release rules than private. Knowing when retainage typically releases helps you size [contractor working capital](/contractor-working-capital) or [contractor line of credit](/contractor-line-of-credit) draws. This timing-specific angle is distinct from [contractor waiting on invoices](/invoice-factoring-contractors), which covers general invoice timing; this section covers retainage release timing.
+Release often happens at final inspection and acceptance, sometimes 30–60 days after substantial completion. Some contracts specify a percentage held until project closeout. The timeline varies by contract and project type. Government work may have different release rules than private. Knowing when retainage typically releases helps you size [contractor working capital](/contractor-working-capital) or [contractor line of credit](/contractor-line-of-credit) draws. This timing-specific angle is distinct from [contractor waiting on invoices](/invoice-factoring-contractors), which covers general invoice timing; this section covers retainage release timing.
 
 ## What if retainage is combined with slow payment terms?
 
@@ -78,7 +79,7 @@ When you have several projects with retainage held, the total amount tied up can
 
 ## How do contractors use a line of credit specifically for retainage?
 
-Some contractors secure a [contractor line of credit](/contractor-line-of-credit) before starting projects with retainage. They draw when retainage is held and repay when it is released. The revolving structure fits the pattern—each project may hold retainage until closeout. For line of credit use cases, see [when contractors need a line of credit](/blog/when-contractors-need-line-of-credit/).
+Some contractors secure a [contractor line of credit](/contractor-line-of-credit) before starting projects with retainage. They draw when retainage is held and repay when it is released. The revolving structure fits the pattern: each project may hold retainage until closeout. For line of credit use cases, see [when contractors need a line of credit](/blog/when-contractors-need-line-of-credit/).
 
 ## What if retainage is combined with net-60 or net-90 terms?
 
@@ -86,7 +87,7 @@ When clients pay net-60 or net-90 and also hold retainage, the total wait can be
 
 ## Lien rights as protection when retainage is disputed or delayed
 
-When retainage release is delayed beyond the contractual timeline—or disputed—contractors have legal tools available beyond financing. Mechanic's lien rights vary by state but generally allow a contractor to place a lien on the property when payment is withheld without cause. The threat of a lien (and the cost and complexity it creates for the owner) can accelerate retainage release in cases where the delay is not legitimate.
+When retainage release is delayed beyond the contractual timeline (or disputed), contractors have legal tools available beyond financing. Mechanic's lien rights vary by state but generally allow a contractor to place a lien on the property when payment is withheld without cause. The threat of a lien (and the cost and complexity it creates for the owner) can accelerate retainage release in cases where the delay is not legitimate.
 
 Practical steps when retainage is overdue:
 1. Document the completion date, any punch list items completed, and final inspection results
@@ -94,7 +95,7 @@ Practical steps when retainage is overdue:
 3. Send a formal written demand for retainage payment with the contractual basis cited
 4. Consult with a construction attorney about lien rights in your jurisdiction if written demand is ignored
 
-Lien rights have deadlines—the window to file varies by state and contract type, and missing the deadline can eliminate your legal recourse. Contractors who understand their lien rights and act within deadlines protect themselves against unjustified retainage withholding. Financing tools—[contractor working capital](/contractor-working-capital) and [contractor line of credit](/contractor-line-of-credit)—address the timing gap while you pursue release. Legal tools address disputes where release is being wrongfully withheld.
+Lien rights have deadlines: the window to file varies by state and contract type, and missing the deadline can eliminate your legal recourse. Contractors who understand their lien rights and act within deadlines protect themselves against unjustified retainage withholding. Financing tools, [contractor working capital](/contractor-working-capital) and [contractor line of credit](/contractor-line-of-credit), address the timing gap while you pursue release. Legal tools address disputes where release is being wrongfully withheld.
 
 ## Related articles
 
