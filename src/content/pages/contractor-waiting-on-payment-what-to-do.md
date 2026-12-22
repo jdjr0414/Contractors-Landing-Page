@@ -64,6 +64,8 @@ Net-60 and net-90 terms are common in commercial and government construction. La
 
 Before funding, try escalation. **Day 1 past due**: Send a polite reminder. **Day 7**: Call the project manager or accounts payable. **Day 14**: Escalate to a supervisor. **Day 30**: Document everything; consider [accounts receivable financing](/accounts-receivable-financing-contractors) if the invoice is valid and the client is creditworthy. Some delays are administrative—a call can resolve them. This escalation sequence is an actionable "what to do"—distinct from [contractor slow-paying clients](/contractor-slow-paying-clients), which focuses on the client relationship and bidding.
 
+On a California job where the payer wants a lien waiver before releasing a progress payment, note that the statutory unconditional form itself tells unpaid claimants to use a conditional waiver instead. See [California conditional waiver and release on progress payment](/california-conditional-waiver-progress-payment/).
+
 ## Related Guides
 
 - [Contractor Cash Flow Guide](/contractor-cash-flow-problems) – Full overview of contractor cash flow
