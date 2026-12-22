@@ -1,5 +1,6 @@
 ---
 import { site } from "../data/site";
+import LeadConsent from "./LeadConsent.astro";
 
 const formspreeId = "xbdzbqjw";
 const action = `https://formspree.io/f/${formspreeId}`;
@@ -73,6 +74,8 @@ const action = `https://formspree.io/f/${formspreeId}`;
   <p class="contact-form-status contact-form-status--error" id="contact-form-error" hidden>
     Something went wrong. Please call us directly at {site.phone}
   </p>
+
+  <LeadConsent />
 
   <button type="submit" class="btn contact-form-submit">Get Help Now — We'll Call You Back</button>
 </form>
