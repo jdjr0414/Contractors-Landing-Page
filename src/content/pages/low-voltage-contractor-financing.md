@@ -101,7 +101,7 @@ While hardware dominates project cost, skilled technician labor is still a signi
 
 **Distributor relationships**: an established account with Anixter, WESCO, or Graybar indicates an operational business with a real hardware procurement history. Some lenders consider the distributor relationship when evaluating material purchase financing.
 
-**Licensing**: low voltage, security, fire alarm, and communications contractor licensing requirements vary by state. Active licensing appropriate to the work being performed is typically verified.
+**Licensing**: low voltage, security, fire alarm, and communications contractor licensing requirements vary by state. Active licensing appropriate to the work being performed is typically verified. If you are weighing a low voltage license against a full electrical contractor license, see [how to start an electrical business](/how-to-start-an-electrical-business/) for the California C-10 and Texas TDLR requirements.
 
 **Project documentation**: a signed subcontract with a GC or a signed proposal with a direct client, along with distributor purchase orders or quotes for the hardware, provides strong support for a material financing request.
 
