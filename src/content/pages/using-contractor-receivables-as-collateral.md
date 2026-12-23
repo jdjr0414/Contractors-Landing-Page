@@ -34,7 +34,7 @@ ogType: website
 
 ## Why receivables are powerful collateral for contractors
 
-Construction businesses generate receivables every time they submit a pay application or invoice for completed work. Until those invoices are paid, they represent value on paper but not in your bank account. Meanwhile, payroll, suppliers, and subs need cash on their own schedules.
+Construction businesses generate receivables every time they submit a pay application or invoice for completed work. Until those invoices are paid, they represent value on paper but not in your bank account. On AIA contracts, that pay application is the G702 with its G703 continuation sheet; see [how AIA billing works](/aia-billing-g702-g703/) for what each form shows. Meanwhile, payroll, suppliers, and subs need cash on their own schedules.
 
 Using receivables as collateral recognizes that these unpaid invoices are real assets. When lenders and factors understand your customers and projects, they can safely advance a portion of that value to you before the cash arrives. The closer a facility tracks to your receivables, the more it can flex as your workload grows or shrinks.
 

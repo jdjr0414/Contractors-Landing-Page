@@ -28,7 +28,7 @@ faq:
 ## Draws and progress billing
 
 **Draws** are milestone-based payments. Contractors complete work, submit a payment application, and wait for approval and payment. The process can take 30–45 days or more.
-**Progress billing** ties payment to the same milestones. For the full timing impact, see [contractor draw schedule cash flow](/contractor-draw-schedule-cash-flow) and [contractor progress billing cash flow](/contractor-cash-flow-problems).
+**Progress billing** ties payment to the same milestones. For the full timing impact, see [contractor draw schedule cash flow](/contractor-draw-schedule-cash-flow) and [contractor progress billing cash flow](/contractor-cash-flow-problems). Progress billing is measured against your [schedule of values](/schedule-of-values), the line-item breakdown of the contract sum that each pay application bills against.
 
 ## Retainage
 

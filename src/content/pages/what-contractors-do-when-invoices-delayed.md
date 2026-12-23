@@ -72,7 +72,7 @@ Some contractors add a margin to cover the cost of carrying receivables when the
 
 ## When to escalate vs when to fund
 
-**Escalate** when the delay is operational—wrong coding, lost invoice, approval stuck. A call or email may resolve it. **Fund** when the delay is structural—net-60 means 60 days regardless of follow-up. Funding bridges the gap; escalation addresses fixable problems. Some contractors do both: follow up to speed payment while using [contractor working capital](/contractor-working-capital) or [accounts receivable financing](/accounts-receivable-financing-contractors) to cover the wait. This decision framework is about actions—distinct from [contractor waiting on invoices](/invoice-factoring-contractors), which explains why the wait happens.
+**Escalate** when the delay is operational—wrong coding, lost invoice, approval stuck. A call or email may resolve it. **Fund** when the delay is structural—net-60 means 60 days regardless of follow-up. Funding bridges the gap; escalation addresses fixable problems. Some contractors do both: follow up to speed payment while using [contractor working capital](/contractor-working-capital) or [accounts receivable financing](/accounts-receivable-financing-contractors) to cover the wait. This decision framework is about actions—distinct from [contractor waiting on invoices](/invoice-factoring-contractors), which explains why the wait happens. If the job is in Texas and the invoice stays unpaid, the notice and filing deadlines that protect your lien rights are covered in [Texas mechanics lien deadlines](/texas-mechanics-lien/).
 
 ## Related guides
 
