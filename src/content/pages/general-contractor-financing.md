@@ -112,7 +112,7 @@ This structural gap is why GCs with $10M+ in annual volume typically maintain $5
 - **Subcontractor invoices and lien waivers**: demonstrate sub-payment status and lien waiver compliance
 - **Bank statements** (3–6 months): show draw receipt patterns and operating cash management
 - **Bonding capacity documentation**: demonstrates surety-grade financial strength
-- **License and insurance**: contractor license, general liability, and workers' comp typically required
+- **License and insurance**: contractor license, general liability, and workers' comp typically required. If you are still at the startup stage, license rules for small jobs vary by state; see [how to start a handyman business](/how-to-start-a-handyman-business/) for two state examples
 
 For a full preparation guide, see [how to prepare for contractor financing approval](/blog/prepare-contractor-financing-approval/).
 
