@@ -78,7 +78,7 @@ A GC using customer financing still needs working capital. Even when a lender is
 
 ## Who offers GC customer financing programs
 
-**Home improvement financing platforms**: companies like Greensky, Hearth, Mosaic, Service Finance, and others provide point-of-sale financing programs designed for contractors. GCs sign up as merchants, present financing at the estimate, and receive payment from the lender after project completion.
+**Home improvement financing platforms**: companies like Greensky, Hearth, Mosaic, Service Finance, and others provide point-of-sale financing programs designed for contractors. GCs sign up as merchants, present financing at the estimate, and receive payment from the lender after project completion. For what Hearth, Wisetack and GreenSky each publish about contractor fees, loan amounts and payout timing, see [Hearth vs Wisetack vs GreenSky](/hearth-vs-wisetack-vs-greensky/).
 
 **Regional banks and credit unions**: some offer construction loan programs specifically for homeowners funding renovation projects. These work better for larger projects with longer timelines than fast-approval point-of-sale programs.
 
