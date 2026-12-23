@@ -34,7 +34,7 @@ Contractors may use [contractor working capital](/contractor-working-capital), a
 
 ## When do large material deposits create the most pressure?
 
-When the order is needed to start or continue a job, but the client has not paid yet. The job is profitable; the timing creates the pressure. You cannot start without the materials. You cannot get the materials without the deposit. [Contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) can break that logjam. For job starts, see [when a contractor needs working capital to start a job](/blog/working-capital-start-job/).
+When the order is needed to start or continue a job, but the client has not paid yet. The job is profitable; the timing creates the pressure. You cannot start without the materials. You cannot get the materials without the deposit. [Contractor working capital](/contractor-working-capital) or a [contractor line of credit](/contractor-line-of-credit) can break that logjam. For job starts, see [when a contractor needs working capital to start a job](/blog/working-capital-start-job/). If the materials are already installed on a California job and the payment never comes, your lien rights run on strict deadlines; see [California mechanics lien deadlines](/california-mechanics-lien/).
 
 ## Is a line of credit better than working capital for large deposits?
 
