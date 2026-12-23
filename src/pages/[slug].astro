@@ -191,3 +191,8 @@ const fundingOptionsTableSchema = entry.slug === "all-funding-options" ? {
   </article>
   </section>
 </BaseLayout>
+<style is:global>
+  /* Mobile: html/body hide horizontal overflow, so wide markdown tables and long URLs were clipped, not scrollable. Display-only. */
+  article.container.prose table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  article.container.prose p a, article.container.prose li a { overflow-wrap: anywhere; }
+</style>
