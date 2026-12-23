@@ -26,7 +26,7 @@ Suppliers often want payment before or upon delivery. Clients pay after mileston
 
 ## Why do contractors need to fund material purchases?
 
-Suppliers often require payment before or upon delivery. Client payments may arrive after milestones or completion. Contractors need to fund materials upfront to start or continue jobs. You cannot pour concrete without ordering it first. You cannot frame without lumber. The construction process requires materials before payment. For more on contractor timing gaps, see [contractor cash flow problems](/contractor-cash-flow-problems).
+Suppliers often require payment before or upon delivery. Client payments may arrive after milestones or completion. Contractors need to fund materials upfront to start or continue jobs. You cannot pour concrete without ordering it first. You cannot frame without lumber. The construction process requires materials before payment. For more on contractor timing gaps, see [contractor cash flow problems](/contractor-cash-flow-problems). Many pay applications also require a lien waiver before the check is released; see [conditional vs unconditional lien waivers](/conditional-vs-unconditional-lien-waiver/) for which one to sign before you are paid.
 
 ## How do contractors fund material purchases?
 
