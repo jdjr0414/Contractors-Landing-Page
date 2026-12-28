@@ -2,8 +2,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "contractors-landing-page",
   "compatibility_date": "2025-09-27",
+  // Worker runs only for /api/* (lead relay to the Axiant CRM, worker/lead-handler.js);
+  // all other requests are served straight from static assets as before.
+  "main": "worker/index.js",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
   }
   // www → apex: use Cloudflare Dashboard → Rules → Redirect Rules (Workers static deploy rejects absolute URLs in public/_redirects). See CLOUDFLARE-DOMAIN-SETUP.md.
 }
