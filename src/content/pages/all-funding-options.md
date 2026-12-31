@@ -49,7 +49,6 @@ faq:
 | Pain point | Guide |
 |------------|-------|
 | [Why contractors get denied for financing](/why-contractors-get-denied-financing) | Approval blockers |
-| [What stops contractors qualifying for a line of credit](/what-stops-contractors-qualifying-line-of-credit) | LOC barriers |
 | [Why equipment loans get denied](/why-equipment-loans-denied-construction-companies) | Equipment financing denials |
 | [Why contractors can’t secure bonding](/why-contractors-cant-secure-bonding) | Bonding blockers |
 | [Why construction businesses can’t get bank loans](/why-construction-businesses-cant-get-bank-loans) | Bank denials |
