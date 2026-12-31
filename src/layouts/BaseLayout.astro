@@ -10,8 +10,9 @@ interface Props {
   imageUrl?: string;
   articlePublishedTime?: string;
   articleModifiedTime?: string;
+  noindex?: boolean;
 }
-const { title, description, canonicalUrl, ogType = "website", imageUrl, articlePublishedTime, articleModifiedTime } = Astro.props;
+const { title, description, canonicalUrl, ogType = "website", imageUrl, articlePublishedTime, articleModifiedTime, noindex = false } = Astro.props;
 
 const baseUrl = new URL("/", site.domain).toString();
 const organizationSchema = {
@@ -72,6 +73,7 @@ const websiteSchema = {
   articleModifiedTime={articleModifiedTime}
   twitterSite={site.twitterSite || undefined}
   twitterCreator={site.twitterCreator || undefined}
+  noindex={noindex}
 />
     <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />

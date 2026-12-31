@@ -33,7 +33,9 @@ const pages = defineCollection({
       definition: z.string()
     })).optional(),
     /** When set, rel=canonical points here instead of this page. Use for near-duplicate content to consolidate SEO. */
-    canonicalPointsTo: z.string().optional()
+    canonicalPointsTo: z.string().optional(),
+    /** true = robots noindex, follow and left out of the sitemap; the page stays live (e.g. nav pages with no search demand). */
+    noindex: z.boolean().optional()
   })
 });
 

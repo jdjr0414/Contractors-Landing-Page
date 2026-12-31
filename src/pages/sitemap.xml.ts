@@ -39,6 +39,8 @@ export const GET: APIRoute = async () => {
     // Pages whose canonical points at another page are not indexable themselves: keep them out
     // of the sitemap (Google: list only canonical URLs). The pages stay live and keep their canonical.
     if (p.data.canonicalPointsTo) continue;
+    // noindex pages stay live for visitors but are not listed for search engines.
+    if (p.data.noindex) continue;
     const lastmod = p.data.dateModified?.toISOString().split("T")[0] ?? now;
     const changefreq = ["faq", "about", "contact"].includes(p.slug) ? "monthly" : "weekly";
     urlEntries.push({ path: toTrailingSlash(p.data.canonicalPath), lastmod, priority: 0.7, changefreq });

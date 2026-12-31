@@ -13,14 +13,16 @@ interface Props {
   twitterSite?: string;
   /** Optional: @handle for twitter:creator */
   twitterCreator?: string;
+  /** Optional: true = noindex, follow (page stays live for visitors, out of search) */
+  noindex?: boolean;
 }
-const { title, description, canonicalUrl, ogType = "website", imageUrl, articlePublishedTime, articleModifiedTime, twitterSite, twitterCreator } = Astro.props;
+const { title, description, canonicalUrl, ogType = "website", imageUrl, articlePublishedTime, articleModifiedTime, twitterSite, twitterCreator, noindex = false } = Astro.props;
 const defaultImage = "https://images.unsplash.com/photo-1766939514629-ca726d1a33ba?w=1200&q=80";
 const image = imageUrl ?? defaultImage;
 ---
 <title>{title}</title>
 <meta name="description" content={description} />
-<meta name="robots" content="index, follow" />
+<meta name="robots" content={noindex ? "noindex, follow" : "index, follow"} />
 <link rel="canonical" href={canonicalUrl} />
 <meta property="og:locale" content="en_US" />
 <meta property="og:title" content={title} />
